@@ -1,0 +1,6226 @@
+[
+  {
+    "family": "Inter",
+    "weight": "400",
+    "style": "italic",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Inter__400_italic.ttf"
+  },
+  {
+    "family": "Inter",
+    "weight": "700",
+    "style": "italic",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Inter__700_italic.ttf"
+  },
+  {
+    "family": "Inter",
+    "weight": "300",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Inter__300_normal.ttf"
+  },
+  {
+    "family": "Inter",
+    "weight": "400",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Inter__400_normal.ttf"
+  },
+  {
+    "family": "Inter",
+    "weight": "500",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Inter__500_normal.ttf"
+  },
+  {
+    "family": "Inter",
+    "weight": "600",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Inter__600_normal.ttf"
+  },
+  {
+    "family": "Inter",
+    "weight": "700",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Inter__700_normal.ttf"
+  },
+  {
+    "family": "Roboto",
+    "weight": "400",
+    "style": "italic",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Roboto__400_italic.ttf"
+  },
+  {
+    "family": "Roboto",
+    "weight": "700",
+    "style": "italic",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Roboto__700_italic.ttf"
+  },
+  {
+    "family": "Roboto",
+    "weight": "300",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Roboto__300_normal.ttf"
+  },
+  {
+    "family": "Roboto",
+    "weight": "400",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Roboto__400_normal.ttf"
+  },
+  {
+    "family": "Roboto",
+    "weight": "500",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Roboto__500_normal.ttf"
+  },
+  {
+    "family": "Roboto",
+    "weight": "600",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Roboto__600_normal.ttf"
+  },
+  {
+    "family": "Roboto",
+    "weight": "700",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Roboto__700_normal.ttf"
+  },
+  {
+    "family": "Open Sans",
+    "weight": "400",
+    "style": "italic",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Open_Sans__400_italic.ttf"
+  },
+  {
+    "family": "Open Sans",
+    "weight": "700",
+    "style": "italic",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Open_Sans__700_italic.ttf"
+  },
+  {
+    "family": "Open Sans",
+    "weight": "300",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Open_Sans__300_normal.ttf"
+  },
+  {
+    "family": "Open Sans",
+    "weight": "400",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Open_Sans__400_normal.ttf"
+  },
+  {
+    "family": "Open Sans",
+    "weight": "500",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Open_Sans__500_normal.ttf"
+  },
+  {
+    "family": "Open Sans",
+    "weight": "600",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Open_Sans__600_normal.ttf"
+  },
+  {
+    "family": "Open Sans",
+    "weight": "700",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Open_Sans__700_normal.ttf"
+  },
+  {
+    "family": "Montserrat",
+    "weight": "400",
+    "style": "italic",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Montserrat__400_italic.ttf"
+  },
+  {
+    "family": "Montserrat",
+    "weight": "700",
+    "style": "italic",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Montserrat__700_italic.ttf"
+  },
+  {
+    "family": "Montserrat",
+    "weight": "300",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Montserrat__300_normal.ttf"
+  },
+  {
+    "family": "Montserrat",
+    "weight": "400",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Montserrat__400_normal.ttf"
+  },
+  {
+    "family": "Montserrat",
+    "weight": "500",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Montserrat__500_normal.ttf"
+  },
+  {
+    "family": "Montserrat",
+    "weight": "600",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Montserrat__600_normal.ttf"
+  },
+  {
+    "family": "Montserrat",
+    "weight": "700",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Montserrat__700_normal.ttf"
+  },
+  {
+    "family": "Poppins",
+    "weight": "400",
+    "style": "italic",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Poppins__400_italic.ttf"
+  },
+  {
+    "family": "Poppins",
+    "weight": "700",
+    "style": "italic",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Poppins__700_italic.ttf"
+  },
+  {
+    "family": "Poppins",
+    "weight": "300",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Poppins__300_normal.ttf"
+  },
+  {
+    "family": "Poppins",
+    "weight": "400",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Poppins__400_normal.ttf"
+  },
+  {
+    "family": "Poppins",
+    "weight": "500",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Poppins__500_normal.ttf"
+  },
+  {
+    "family": "Poppins",
+    "weight": "600",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Poppins__600_normal.ttf"
+  },
+  {
+    "family": "Poppins",
+    "weight": "700",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Poppins__700_normal.ttf"
+  },
+  {
+    "family": "Lato",
+    "weight": "400",
+    "style": "italic",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Lato__400_italic.ttf"
+  },
+  {
+    "family": "Lato",
+    "weight": "700",
+    "style": "italic",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Lato__700_italic.ttf"
+  },
+  {
+    "family": "Lato",
+    "weight": "300",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Lato__300_normal.ttf"
+  },
+  {
+    "family": "Lato",
+    "weight": "400",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Lato__400_normal.ttf"
+  },
+  {
+    "family": "Lato",
+    "weight": "700",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Lato__700_normal.ttf"
+  },
+  {
+    "family": "Plus Jakarta Sans",
+    "weight": "400",
+    "style": "italic",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Plus_Jakarta_Sans__400_italic.ttf"
+  },
+  {
+    "family": "Plus Jakarta Sans",
+    "weight": "700",
+    "style": "italic",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Plus_Jakarta_Sans__700_italic.ttf"
+  },
+  {
+    "family": "Plus Jakarta Sans",
+    "weight": "300",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Plus_Jakarta_Sans__300_normal.ttf"
+  },
+  {
+    "family": "Plus Jakarta Sans",
+    "weight": "400",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Plus_Jakarta_Sans__400_normal.ttf"
+  },
+  {
+    "family": "Plus Jakarta Sans",
+    "weight": "500",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Plus_Jakarta_Sans__500_normal.ttf"
+  },
+  {
+    "family": "Plus Jakarta Sans",
+    "weight": "600",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Plus_Jakarta_Sans__600_normal.ttf"
+  },
+  {
+    "family": "Plus Jakarta Sans",
+    "weight": "700",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Plus_Jakarta_Sans__700_normal.ttf"
+  },
+  {
+    "family": "DM Sans",
+    "weight": "400",
+    "style": "italic",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\DM_Sans__400_italic.ttf"
+  },
+  {
+    "family": "DM Sans",
+    "weight": "700",
+    "style": "italic",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\DM_Sans__700_italic.ttf"
+  },
+  {
+    "family": "DM Sans",
+    "weight": "300",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\DM_Sans__300_normal.ttf"
+  },
+  {
+    "family": "DM Sans",
+    "weight": "400",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\DM_Sans__400_normal.ttf"
+  },
+  {
+    "family": "DM Sans",
+    "weight": "500",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\DM_Sans__500_normal.ttf"
+  },
+  {
+    "family": "DM Sans",
+    "weight": "600",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\DM_Sans__600_normal.ttf"
+  },
+  {
+    "family": "DM Sans",
+    "weight": "700",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\DM_Sans__700_normal.ttf"
+  },
+  {
+    "family": "Work Sans",
+    "weight": "400",
+    "style": "italic",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Work_Sans__400_italic.ttf"
+  },
+  {
+    "family": "Work Sans",
+    "weight": "700",
+    "style": "italic",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Work_Sans__700_italic.ttf"
+  },
+  {
+    "family": "Work Sans",
+    "weight": "300",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Work_Sans__300_normal.ttf"
+  },
+  {
+    "family": "Work Sans",
+    "weight": "400",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Work_Sans__400_normal.ttf"
+  },
+  {
+    "family": "Work Sans",
+    "weight": "500",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Work_Sans__500_normal.ttf"
+  },
+  {
+    "family": "Work Sans",
+    "weight": "600",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Work_Sans__600_normal.ttf"
+  },
+  {
+    "family": "Work Sans",
+    "weight": "700",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Work_Sans__700_normal.ttf"
+  },
+  {
+    "family": "Nunito",
+    "weight": "400",
+    "style": "italic",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Nunito__400_italic.ttf"
+  },
+  {
+    "family": "Nunito",
+    "weight": "700",
+    "style": "italic",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Nunito__700_italic.ttf"
+  },
+  {
+    "family": "Nunito",
+    "weight": "300",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Nunito__300_normal.ttf"
+  },
+  {
+    "family": "Nunito",
+    "weight": "400",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Nunito__400_normal.ttf"
+  },
+  {
+    "family": "Nunito",
+    "weight": "500",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Nunito__500_normal.ttf"
+  },
+  {
+    "family": "Nunito",
+    "weight": "600",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Nunito__600_normal.ttf"
+  },
+  {
+    "family": "Nunito",
+    "weight": "700",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Nunito__700_normal.ttf"
+  },
+  {
+    "family": "Nunito Sans",
+    "weight": "400",
+    "style": "italic",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Nunito_Sans__400_italic.ttf"
+  },
+  {
+    "family": "Nunito Sans",
+    "weight": "700",
+    "style": "italic",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Nunito_Sans__700_italic.ttf"
+  },
+  {
+    "family": "Nunito Sans",
+    "weight": "300",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Nunito_Sans__300_normal.ttf"
+  },
+  {
+    "family": "Nunito Sans",
+    "weight": "400",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Nunito_Sans__400_normal.ttf"
+  },
+  {
+    "family": "Nunito Sans",
+    "weight": "500",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Nunito_Sans__500_normal.ttf"
+  },
+  {
+    "family": "Nunito Sans",
+    "weight": "600",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Nunito_Sans__600_normal.ttf"
+  },
+  {
+    "family": "Nunito Sans",
+    "weight": "700",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Nunito_Sans__700_normal.ttf"
+  },
+  {
+    "family": "Rubik",
+    "weight": "400",
+    "style": "italic",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Rubik__400_italic.ttf"
+  },
+  {
+    "family": "Rubik",
+    "weight": "700",
+    "style": "italic",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Rubik__700_italic.ttf"
+  },
+  {
+    "family": "Rubik",
+    "weight": "300",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Rubik__300_normal.ttf"
+  },
+  {
+    "family": "Rubik",
+    "weight": "400",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Rubik__400_normal.ttf"
+  },
+  {
+    "family": "Rubik",
+    "weight": "500",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Rubik__500_normal.ttf"
+  },
+  {
+    "family": "Rubik",
+    "weight": "600",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Rubik__600_normal.ttf"
+  },
+  {
+    "family": "Rubik",
+    "weight": "700",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Rubik__700_normal.ttf"
+  },
+  {
+    "family": "Raleway",
+    "weight": "400",
+    "style": "italic",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Raleway__400_italic.ttf"
+  },
+  {
+    "family": "Raleway",
+    "weight": "700",
+    "style": "italic",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Raleway__700_italic.ttf"
+  },
+  {
+    "family": "Raleway",
+    "weight": "300",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Raleway__300_normal.ttf"
+  },
+  {
+    "family": "Raleway",
+    "weight": "400",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Raleway__400_normal.ttf"
+  },
+  {
+    "family": "Raleway",
+    "weight": "500",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Raleway__500_normal.ttf"
+  },
+  {
+    "family": "Raleway",
+    "weight": "600",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Raleway__600_normal.ttf"
+  },
+  {
+    "family": "Raleway",
+    "weight": "700",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Raleway__700_normal.ttf"
+  },
+  {
+    "family": "Ubuntu",
+    "weight": "400",
+    "style": "italic",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Ubuntu__400_italic.ttf"
+  },
+  {
+    "family": "Ubuntu",
+    "weight": "700",
+    "style": "italic",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Ubuntu__700_italic.ttf"
+  },
+  {
+    "family": "Ubuntu",
+    "weight": "300",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Ubuntu__300_normal.ttf"
+  },
+  {
+    "family": "Ubuntu",
+    "weight": "400",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Ubuntu__400_normal.ttf"
+  },
+  {
+    "family": "Ubuntu",
+    "weight": "500",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Ubuntu__500_normal.ttf"
+  },
+  {
+    "family": "Ubuntu",
+    "weight": "700",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Ubuntu__700_normal.ttf"
+  },
+  {
+    "family": "Outfit",
+    "weight": "300",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Outfit__300_normal.ttf"
+  },
+  {
+    "family": "Outfit",
+    "weight": "400",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Outfit__400_normal.ttf"
+  },
+  {
+    "family": "Outfit",
+    "weight": "500",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Outfit__500_normal.ttf"
+  },
+  {
+    "family": "Outfit",
+    "weight": "600",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Outfit__600_normal.ttf"
+  },
+  {
+    "family": "Outfit",
+    "weight": "700",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Outfit__700_normal.ttf"
+  },
+  {
+    "family": "Manrope",
+    "weight": "300",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Manrope__300_normal.ttf"
+  },
+  {
+    "family": "Manrope",
+    "weight": "400",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Manrope__400_normal.ttf"
+  },
+  {
+    "family": "Manrope",
+    "weight": "500",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Manrope__500_normal.ttf"
+  },
+  {
+    "family": "Manrope",
+    "weight": "600",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Manrope__600_normal.ttf"
+  },
+  {
+    "family": "Manrope",
+    "weight": "700",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Manrope__700_normal.ttf"
+  },
+  {
+    "family": "Figtree",
+    "weight": "400",
+    "style": "italic",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Figtree__400_italic.ttf"
+  },
+  {
+    "family": "Figtree",
+    "weight": "700",
+    "style": "italic",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Figtree__700_italic.ttf"
+  },
+  {
+    "family": "Figtree",
+    "weight": "300",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Figtree__300_normal.ttf"
+  },
+  {
+    "family": "Figtree",
+    "weight": "400",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Figtree__400_normal.ttf"
+  },
+  {
+    "family": "Figtree",
+    "weight": "500",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Figtree__500_normal.ttf"
+  },
+  {
+    "family": "Figtree",
+    "weight": "600",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Figtree__600_normal.ttf"
+  },
+  {
+    "family": "Figtree",
+    "weight": "700",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Figtree__700_normal.ttf"
+  },
+  {
+    "family": "Barlow",
+    "weight": "400",
+    "style": "italic",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Barlow__400_italic.ttf"
+  },
+  {
+    "family": "Barlow",
+    "weight": "700",
+    "style": "italic",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Barlow__700_italic.ttf"
+  },
+  {
+    "family": "Barlow",
+    "weight": "300",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Barlow__300_normal.ttf"
+  },
+  {
+    "family": "Barlow",
+    "weight": "400",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Barlow__400_normal.ttf"
+  },
+  {
+    "family": "Barlow",
+    "weight": "500",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Barlow__500_normal.ttf"
+  },
+  {
+    "family": "Barlow",
+    "weight": "600",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Barlow__600_normal.ttf"
+  },
+  {
+    "family": "Barlow",
+    "weight": "700",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Barlow__700_normal.ttf"
+  },
+  {
+    "family": "Barlow Condensed",
+    "weight": "400",
+    "style": "italic",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Barlow_Condensed__400_italic.ttf"
+  },
+  {
+    "family": "Barlow Condensed",
+    "weight": "700",
+    "style": "italic",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Barlow_Condensed__700_italic.ttf"
+  },
+  {
+    "family": "Barlow Condensed",
+    "weight": "300",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Barlow_Condensed__300_normal.ttf"
+  },
+  {
+    "family": "Barlow Condensed",
+    "weight": "400",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Barlow_Condensed__400_normal.ttf"
+  },
+  {
+    "family": "Barlow Condensed",
+    "weight": "500",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Barlow_Condensed__500_normal.ttf"
+  },
+  {
+    "family": "Barlow Condensed",
+    "weight": "600",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Barlow_Condensed__600_normal.ttf"
+  },
+  {
+    "family": "Barlow Condensed",
+    "weight": "700",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Barlow_Condensed__700_normal.ttf"
+  },
+  {
+    "family": "Barlow Semi Condensed",
+    "weight": "400",
+    "style": "italic",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Barlow_Semi_Condensed__400_italic.ttf"
+  },
+  {
+    "family": "Barlow Semi Condensed",
+    "weight": "700",
+    "style": "italic",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Barlow_Semi_Condensed__700_italic.ttf"
+  },
+  {
+    "family": "Barlow Semi Condensed",
+    "weight": "300",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Barlow_Semi_Condensed__300_normal.ttf"
+  },
+  {
+    "family": "Barlow Semi Condensed",
+    "weight": "400",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Barlow_Semi_Condensed__400_normal.ttf"
+  },
+  {
+    "family": "Barlow Semi Condensed",
+    "weight": "500",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Barlow_Semi_Condensed__500_normal.ttf"
+  },
+  {
+    "family": "Barlow Semi Condensed",
+    "weight": "600",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Barlow_Semi_Condensed__600_normal.ttf"
+  },
+  {
+    "family": "Barlow Semi Condensed",
+    "weight": "700",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Barlow_Semi_Condensed__700_normal.ttf"
+  },
+  {
+    "family": "Jost",
+    "weight": "400",
+    "style": "italic",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Jost__400_italic.ttf"
+  },
+  {
+    "family": "Jost",
+    "weight": "700",
+    "style": "italic",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Jost__700_italic.ttf"
+  },
+  {
+    "family": "Jost",
+    "weight": "300",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Jost__300_normal.ttf"
+  },
+  {
+    "family": "Jost",
+    "weight": "400",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Jost__400_normal.ttf"
+  },
+  {
+    "family": "Jost",
+    "weight": "500",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Jost__500_normal.ttf"
+  },
+  {
+    "family": "Jost",
+    "weight": "600",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Jost__600_normal.ttf"
+  },
+  {
+    "family": "Jost",
+    "weight": "700",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Jost__700_normal.ttf"
+  },
+  {
+    "family": "Source Sans 3",
+    "weight": "400",
+    "style": "italic",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Source_Sans_3__400_italic.ttf"
+  },
+  {
+    "family": "Source Sans 3",
+    "weight": "700",
+    "style": "italic",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Source_Sans_3__700_italic.ttf"
+  },
+  {
+    "family": "Source Sans 3",
+    "weight": "300",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Source_Sans_3__300_normal.ttf"
+  },
+  {
+    "family": "Source Sans 3",
+    "weight": "400",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Source_Sans_3__400_normal.ttf"
+  },
+  {
+    "family": "Source Sans 3",
+    "weight": "500",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Source_Sans_3__500_normal.ttf"
+  },
+  {
+    "family": "Source Sans 3",
+    "weight": "600",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Source_Sans_3__600_normal.ttf"
+  },
+  {
+    "family": "Source Sans 3",
+    "weight": "700",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Source_Sans_3__700_normal.ttf"
+  },
+  {
+    "family": "Mulish",
+    "weight": "400",
+    "style": "italic",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Mulish__400_italic.ttf"
+  },
+  {
+    "family": "Mulish",
+    "weight": "700",
+    "style": "italic",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Mulish__700_italic.ttf"
+  },
+  {
+    "family": "Mulish",
+    "weight": "300",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Mulish__300_normal.ttf"
+  },
+  {
+    "family": "Mulish",
+    "weight": "400",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Mulish__400_normal.ttf"
+  },
+  {
+    "family": "Mulish",
+    "weight": "500",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Mulish__500_normal.ttf"
+  },
+  {
+    "family": "Mulish",
+    "weight": "600",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Mulish__600_normal.ttf"
+  },
+  {
+    "family": "Mulish",
+    "weight": "700",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Mulish__700_normal.ttf"
+  },
+  {
+    "family": "Quicksand",
+    "weight": "300",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Quicksand__300_normal.ttf"
+  },
+  {
+    "family": "Quicksand",
+    "weight": "400",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Quicksand__400_normal.ttf"
+  },
+  {
+    "family": "Quicksand",
+    "weight": "500",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Quicksand__500_normal.ttf"
+  },
+  {
+    "family": "Quicksand",
+    "weight": "600",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Quicksand__600_normal.ttf"
+  },
+  {
+    "family": "Quicksand",
+    "weight": "700",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Quicksand__700_normal.ttf"
+  },
+  {
+    "family": "Karla",
+    "weight": "400",
+    "style": "italic",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Karla__400_italic.ttf"
+  },
+  {
+    "family": "Karla",
+    "weight": "700",
+    "style": "italic",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Karla__700_italic.ttf"
+  },
+  {
+    "family": "Karla",
+    "weight": "300",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Karla__300_normal.ttf"
+  },
+  {
+    "family": "Karla",
+    "weight": "400",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Karla__400_normal.ttf"
+  },
+  {
+    "family": "Karla",
+    "weight": "500",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Karla__500_normal.ttf"
+  },
+  {
+    "family": "Karla",
+    "weight": "600",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Karla__600_normal.ttf"
+  },
+  {
+    "family": "Karla",
+    "weight": "700",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Karla__700_normal.ttf"
+  },
+  {
+    "family": "Fira Sans",
+    "weight": "400",
+    "style": "italic",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Fira_Sans__400_italic.ttf"
+  },
+  {
+    "family": "Fira Sans",
+    "weight": "700",
+    "style": "italic",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Fira_Sans__700_italic.ttf"
+  },
+  {
+    "family": "Fira Sans",
+    "weight": "300",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Fira_Sans__300_normal.ttf"
+  },
+  {
+    "family": "Fira Sans",
+    "weight": "400",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Fira_Sans__400_normal.ttf"
+  },
+  {
+    "family": "Fira Sans",
+    "weight": "500",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Fira_Sans__500_normal.ttf"
+  },
+  {
+    "family": "Fira Sans",
+    "weight": "600",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Fira_Sans__600_normal.ttf"
+  },
+  {
+    "family": "Fira Sans",
+    "weight": "700",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Fira_Sans__700_normal.ttf"
+  },
+  {
+    "family": "PT Sans",
+    "weight": "400",
+    "style": "italic",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\PT_Sans__400_italic.ttf"
+  },
+  {
+    "family": "PT Sans",
+    "weight": "700",
+    "style": "italic",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\PT_Sans__700_italic.ttf"
+  },
+  {
+    "family": "PT Sans",
+    "weight": "400",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\PT_Sans__400_normal.ttf"
+  },
+  {
+    "family": "PT Sans",
+    "weight": "700",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\PT_Sans__700_normal.ttf"
+  },
+  {
+    "family": "Noto Sans",
+    "weight": "400",
+    "style": "italic",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Noto_Sans__400_italic.ttf"
+  },
+  {
+    "family": "Noto Sans",
+    "weight": "700",
+    "style": "italic",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Noto_Sans__700_italic.ttf"
+  },
+  {
+    "family": "Noto Sans",
+    "weight": "300",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Noto_Sans__300_normal.ttf"
+  },
+  {
+    "family": "Noto Sans",
+    "weight": "400",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Noto_Sans__400_normal.ttf"
+  },
+  {
+    "family": "Noto Sans",
+    "weight": "500",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Noto_Sans__500_normal.ttf"
+  },
+  {
+    "family": "Noto Sans",
+    "weight": "600",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Noto_Sans__600_normal.ttf"
+  },
+  {
+    "family": "Noto Sans",
+    "weight": "700",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Noto_Sans__700_normal.ttf"
+  },
+  {
+    "family": "IBM Plex Sans",
+    "weight": "400",
+    "style": "italic",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\IBM_Plex_Sans__400_italic.ttf"
+  },
+  {
+    "family": "IBM Plex Sans",
+    "weight": "700",
+    "style": "italic",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\IBM_Plex_Sans__700_italic.ttf"
+  },
+  {
+    "family": "IBM Plex Sans",
+    "weight": "300",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\IBM_Plex_Sans__300_normal.ttf"
+  },
+  {
+    "family": "IBM Plex Sans",
+    "weight": "400",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\IBM_Plex_Sans__400_normal.ttf"
+  },
+  {
+    "family": "IBM Plex Sans",
+    "weight": "500",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\IBM_Plex_Sans__500_normal.ttf"
+  },
+  {
+    "family": "IBM Plex Sans",
+    "weight": "600",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\IBM_Plex_Sans__600_normal.ttf"
+  },
+  {
+    "family": "IBM Plex Sans",
+    "weight": "700",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\IBM_Plex_Sans__700_normal.ttf"
+  },
+  {
+    "family": "Space Grotesk",
+    "weight": "300",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Space_Grotesk__300_normal.ttf"
+  },
+  {
+    "family": "Space Grotesk",
+    "weight": "400",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Space_Grotesk__400_normal.ttf"
+  },
+  {
+    "family": "Space Grotesk",
+    "weight": "500",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Space_Grotesk__500_normal.ttf"
+  },
+  {
+    "family": "Space Grotesk",
+    "weight": "600",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Space_Grotesk__600_normal.ttf"
+  },
+  {
+    "family": "Space Grotesk",
+    "weight": "700",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Space_Grotesk__700_normal.ttf"
+  },
+  {
+    "family": "Urbanist",
+    "weight": "400",
+    "style": "italic",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Urbanist__400_italic.ttf"
+  },
+  {
+    "family": "Urbanist",
+    "weight": "700",
+    "style": "italic",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Urbanist__700_italic.ttf"
+  },
+  {
+    "family": "Urbanist",
+    "weight": "300",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Urbanist__300_normal.ttf"
+  },
+  {
+    "family": "Urbanist",
+    "weight": "400",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Urbanist__400_normal.ttf"
+  },
+  {
+    "family": "Urbanist",
+    "weight": "500",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Urbanist__500_normal.ttf"
+  },
+  {
+    "family": "Urbanist",
+    "weight": "600",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Urbanist__600_normal.ttf"
+  },
+  {
+    "family": "Urbanist",
+    "weight": "700",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Urbanist__700_normal.ttf"
+  },
+  {
+    "family": "Lexend",
+    "weight": "300",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Lexend__300_normal.ttf"
+  },
+  {
+    "family": "Lexend",
+    "weight": "400",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Lexend__400_normal.ttf"
+  },
+  {
+    "family": "Lexend",
+    "weight": "500",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Lexend__500_normal.ttf"
+  },
+  {
+    "family": "Lexend",
+    "weight": "600",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Lexend__600_normal.ttf"
+  },
+  {
+    "family": "Lexend",
+    "weight": "700",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Lexend__700_normal.ttf"
+  },
+  {
+    "family": "Cabin",
+    "weight": "400",
+    "style": "italic",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Cabin__400_italic.ttf"
+  },
+  {
+    "family": "Cabin",
+    "weight": "700",
+    "style": "italic",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Cabin__700_italic.ttf"
+  },
+  {
+    "family": "Cabin",
+    "weight": "400",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Cabin__400_normal.ttf"
+  },
+  {
+    "family": "Cabin",
+    "weight": "500",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Cabin__500_normal.ttf"
+  },
+  {
+    "family": "Cabin",
+    "weight": "600",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Cabin__600_normal.ttf"
+  },
+  {
+    "family": "Cabin",
+    "weight": "700",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Cabin__700_normal.ttf"
+  },
+  {
+    "family": "Exo 2",
+    "weight": "400",
+    "style": "italic",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Exo_2__400_italic.ttf"
+  },
+  {
+    "family": "Exo 2",
+    "weight": "700",
+    "style": "italic",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Exo_2__700_italic.ttf"
+  },
+  {
+    "family": "Exo 2",
+    "weight": "300",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Exo_2__300_normal.ttf"
+  },
+  {
+    "family": "Exo 2",
+    "weight": "400",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Exo_2__400_normal.ttf"
+  },
+  {
+    "family": "Exo 2",
+    "weight": "500",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Exo_2__500_normal.ttf"
+  },
+  {
+    "family": "Exo 2",
+    "weight": "600",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Exo_2__600_normal.ttf"
+  },
+  {
+    "family": "Exo 2",
+    "weight": "700",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Exo_2__700_normal.ttf"
+  },
+  {
+    "family": "Titillium Web",
+    "weight": "400",
+    "style": "italic",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Titillium_Web__400_italic.ttf"
+  },
+  {
+    "family": "Titillium Web",
+    "weight": "700",
+    "style": "italic",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Titillium_Web__700_italic.ttf"
+  },
+  {
+    "family": "Titillium Web",
+    "weight": "300",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Titillium_Web__300_normal.ttf"
+  },
+  {
+    "family": "Titillium Web",
+    "weight": "400",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Titillium_Web__400_normal.ttf"
+  },
+  {
+    "family": "Titillium Web",
+    "weight": "600",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Titillium_Web__600_normal.ttf"
+  },
+  {
+    "family": "Titillium Web",
+    "weight": "700",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Titillium_Web__700_normal.ttf"
+  },
+  {
+    "family": "Oswald",
+    "weight": "300",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Oswald__300_normal.ttf"
+  },
+  {
+    "family": "Oswald",
+    "weight": "400",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Oswald__400_normal.ttf"
+  },
+  {
+    "family": "Oswald",
+    "weight": "500",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Oswald__500_normal.ttf"
+  },
+  {
+    "family": "Oswald",
+    "weight": "600",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Oswald__600_normal.ttf"
+  },
+  {
+    "family": "Oswald",
+    "weight": "700",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Oswald__700_normal.ttf"
+  },
+  {
+    "family": "Anton",
+    "weight": "400",
+    "style": "normal",
+    "category": "display",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Anton__400_normal.ttf"
+  },
+  {
+    "family": "Bebas Neue",
+    "weight": "400",
+    "style": "normal",
+    "category": "display",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Bebas_Neue__400_normal.ttf"
+  },
+  {
+    "family": "Archivo",
+    "weight": "400",
+    "style": "italic",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Archivo__400_italic.ttf"
+  },
+  {
+    "family": "Archivo",
+    "weight": "700",
+    "style": "italic",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Archivo__700_italic.ttf"
+  },
+  {
+    "family": "Archivo",
+    "weight": "300",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Archivo__300_normal.ttf"
+  },
+  {
+    "family": "Archivo",
+    "weight": "400",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Archivo__400_normal.ttf"
+  },
+  {
+    "family": "Archivo",
+    "weight": "500",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Archivo__500_normal.ttf"
+  },
+  {
+    "family": "Archivo",
+    "weight": "600",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Archivo__600_normal.ttf"
+  },
+  {
+    "family": "Archivo",
+    "weight": "700",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Archivo__700_normal.ttf"
+  },
+  {
+    "family": "Archivo Narrow",
+    "weight": "400",
+    "style": "italic",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Archivo_Narrow__400_italic.ttf"
+  },
+  {
+    "family": "Archivo Narrow",
+    "weight": "700",
+    "style": "italic",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Archivo_Narrow__700_italic.ttf"
+  },
+  {
+    "family": "Archivo Narrow",
+    "weight": "400",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Archivo_Narrow__400_normal.ttf"
+  },
+  {
+    "family": "Archivo Narrow",
+    "weight": "500",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Archivo_Narrow__500_normal.ttf"
+  },
+  {
+    "family": "Archivo Narrow",
+    "weight": "600",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Archivo_Narrow__600_normal.ttf"
+  },
+  {
+    "family": "Archivo Narrow",
+    "weight": "700",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Archivo_Narrow__700_normal.ttf"
+  },
+  {
+    "family": "Archivo Black",
+    "weight": "400",
+    "style": "normal",
+    "category": "display",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Archivo_Black__400_normal.ttf"
+  },
+  {
+    "family": "Red Hat Display",
+    "weight": "400",
+    "style": "italic",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Red_Hat_Display__400_italic.ttf"
+  },
+  {
+    "family": "Red Hat Display",
+    "weight": "700",
+    "style": "italic",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Red_Hat_Display__700_italic.ttf"
+  },
+  {
+    "family": "Red Hat Display",
+    "weight": "300",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Red_Hat_Display__300_normal.ttf"
+  },
+  {
+    "family": "Red Hat Display",
+    "weight": "400",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Red_Hat_Display__400_normal.ttf"
+  },
+  {
+    "family": "Red Hat Display",
+    "weight": "500",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Red_Hat_Display__500_normal.ttf"
+  },
+  {
+    "family": "Red Hat Display",
+    "weight": "600",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Red_Hat_Display__600_normal.ttf"
+  },
+  {
+    "family": "Red Hat Display",
+    "weight": "700",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Red_Hat_Display__700_normal.ttf"
+  },
+  {
+    "family": "Sora",
+    "weight": "300",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Sora__300_normal.ttf"
+  },
+  {
+    "family": "Sora",
+    "weight": "400",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Sora__400_normal.ttf"
+  },
+  {
+    "family": "Sora",
+    "weight": "500",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Sora__500_normal.ttf"
+  },
+  {
+    "family": "Sora",
+    "weight": "600",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Sora__600_normal.ttf"
+  },
+  {
+    "family": "Sora",
+    "weight": "700",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Sora__700_normal.ttf"
+  },
+  {
+    "family": "Be Vietnam Pro",
+    "weight": "400",
+    "style": "italic",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Be_Vietnam_Pro__400_italic.ttf"
+  },
+  {
+    "family": "Be Vietnam Pro",
+    "weight": "700",
+    "style": "italic",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Be_Vietnam_Pro__700_italic.ttf"
+  },
+  {
+    "family": "Be Vietnam Pro",
+    "weight": "300",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Be_Vietnam_Pro__300_normal.ttf"
+  },
+  {
+    "family": "Be Vietnam Pro",
+    "weight": "400",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Be_Vietnam_Pro__400_normal.ttf"
+  },
+  {
+    "family": "Be Vietnam Pro",
+    "weight": "500",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Be_Vietnam_Pro__500_normal.ttf"
+  },
+  {
+    "family": "Be Vietnam Pro",
+    "weight": "600",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Be_Vietnam_Pro__600_normal.ttf"
+  },
+  {
+    "family": "Be Vietnam Pro",
+    "weight": "700",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Be_Vietnam_Pro__700_normal.ttf"
+  },
+  {
+    "family": "Hind",
+    "weight": "300",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Hind__300_normal.ttf"
+  },
+  {
+    "family": "Hind",
+    "weight": "400",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Hind__400_normal.ttf"
+  },
+  {
+    "family": "Hind",
+    "weight": "500",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Hind__500_normal.ttf"
+  },
+  {
+    "family": "Hind",
+    "weight": "600",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Hind__600_normal.ttf"
+  },
+  {
+    "family": "Hind",
+    "weight": "700",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Hind__700_normal.ttf"
+  },
+  {
+    "family": "Heebo",
+    "weight": "300",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Heebo__300_normal.ttf"
+  },
+  {
+    "family": "Heebo",
+    "weight": "400",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Heebo__400_normal.ttf"
+  },
+  {
+    "family": "Heebo",
+    "weight": "500",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Heebo__500_normal.ttf"
+  },
+  {
+    "family": "Heebo",
+    "weight": "600",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Heebo__600_normal.ttf"
+  },
+  {
+    "family": "Heebo",
+    "weight": "700",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Heebo__700_normal.ttf"
+  },
+  {
+    "family": "Kanit",
+    "weight": "400",
+    "style": "italic",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Kanit__400_italic.ttf"
+  },
+  {
+    "family": "Kanit",
+    "weight": "700",
+    "style": "italic",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Kanit__700_italic.ttf"
+  },
+  {
+    "family": "Kanit",
+    "weight": "300",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Kanit__300_normal.ttf"
+  },
+  {
+    "family": "Kanit",
+    "weight": "400",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Kanit__400_normal.ttf"
+  },
+  {
+    "family": "Kanit",
+    "weight": "500",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Kanit__500_normal.ttf"
+  },
+  {
+    "family": "Kanit",
+    "weight": "600",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Kanit__600_normal.ttf"
+  },
+  {
+    "family": "Kanit",
+    "weight": "700",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Kanit__700_normal.ttf"
+  },
+  {
+    "family": "Prompt",
+    "weight": "400",
+    "style": "italic",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Prompt__400_italic.ttf"
+  },
+  {
+    "family": "Prompt",
+    "weight": "700",
+    "style": "italic",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Prompt__700_italic.ttf"
+  },
+  {
+    "family": "Prompt",
+    "weight": "300",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Prompt__300_normal.ttf"
+  },
+  {
+    "family": "Prompt",
+    "weight": "400",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Prompt__400_normal.ttf"
+  },
+  {
+    "family": "Prompt",
+    "weight": "500",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Prompt__500_normal.ttf"
+  },
+  {
+    "family": "Prompt",
+    "weight": "600",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Prompt__600_normal.ttf"
+  },
+  {
+    "family": "Prompt",
+    "weight": "700",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Prompt__700_normal.ttf"
+  },
+  {
+    "family": "Public Sans",
+    "weight": "400",
+    "style": "italic",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Public_Sans__400_italic.ttf"
+  },
+  {
+    "family": "Public Sans",
+    "weight": "700",
+    "style": "italic",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Public_Sans__700_italic.ttf"
+  },
+  {
+    "family": "Public Sans",
+    "weight": "300",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Public_Sans__300_normal.ttf"
+  },
+  {
+    "family": "Public Sans",
+    "weight": "400",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Public_Sans__400_normal.ttf"
+  },
+  {
+    "family": "Public Sans",
+    "weight": "500",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Public_Sans__500_normal.ttf"
+  },
+  {
+    "family": "Public Sans",
+    "weight": "600",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Public_Sans__600_normal.ttf"
+  },
+  {
+    "family": "Public Sans",
+    "weight": "700",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Public_Sans__700_normal.ttf"
+  },
+  {
+    "family": "Atkinson Hyperlegible",
+    "weight": "400",
+    "style": "italic",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Atkinson_Hyperlegible__400_italic.ttf"
+  },
+  {
+    "family": "Atkinson Hyperlegible",
+    "weight": "700",
+    "style": "italic",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Atkinson_Hyperlegible__700_italic.ttf"
+  },
+  {
+    "family": "Atkinson Hyperlegible",
+    "weight": "400",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Atkinson_Hyperlegible__400_normal.ttf"
+  },
+  {
+    "family": "Atkinson Hyperlegible",
+    "weight": "700",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Atkinson_Hyperlegible__700_normal.ttf"
+  },
+  {
+    "family": "Signika",
+    "weight": "300",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Signika__300_normal.ttf"
+  },
+  {
+    "family": "Signika",
+    "weight": "400",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Signika__400_normal.ttf"
+  },
+  {
+    "family": "Signika",
+    "weight": "500",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Signika__500_normal.ttf"
+  },
+  {
+    "family": "Signika",
+    "weight": "600",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Signika__600_normal.ttf"
+  },
+  {
+    "family": "Signika",
+    "weight": "700",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Signika__700_normal.ttf"
+  },
+  {
+    "family": "Asap",
+    "weight": "400",
+    "style": "italic",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Asap__400_italic.ttf"
+  },
+  {
+    "family": "Asap",
+    "weight": "700",
+    "style": "italic",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Asap__700_italic.ttf"
+  },
+  {
+    "family": "Asap",
+    "weight": "300",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Asap__300_normal.ttf"
+  },
+  {
+    "family": "Asap",
+    "weight": "400",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Asap__400_normal.ttf"
+  },
+  {
+    "family": "Asap",
+    "weight": "500",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Asap__500_normal.ttf"
+  },
+  {
+    "family": "Asap",
+    "weight": "600",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Asap__600_normal.ttf"
+  },
+  {
+    "family": "Asap",
+    "weight": "700",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Asap__700_normal.ttf"
+  },
+  {
+    "family": "Maven Pro",
+    "weight": "400",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Maven_Pro__400_normal.ttf"
+  },
+  {
+    "family": "Maven Pro",
+    "weight": "500",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Maven_Pro__500_normal.ttf"
+  },
+  {
+    "family": "Maven Pro",
+    "weight": "600",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Maven_Pro__600_normal.ttf"
+  },
+  {
+    "family": "Maven Pro",
+    "weight": "700",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Maven_Pro__700_normal.ttf"
+  },
+  {
+    "family": "Varela Round",
+    "weight": "400",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Varela_Round__400_normal.ttf"
+  },
+  {
+    "family": "Dosis",
+    "weight": "300",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Dosis__300_normal.ttf"
+  },
+  {
+    "family": "Dosis",
+    "weight": "400",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Dosis__400_normal.ttf"
+  },
+  {
+    "family": "Dosis",
+    "weight": "500",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Dosis__500_normal.ttf"
+  },
+  {
+    "family": "Dosis",
+    "weight": "600",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Dosis__600_normal.ttf"
+  },
+  {
+    "family": "Dosis",
+    "weight": "700",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Dosis__700_normal.ttf"
+  },
+  {
+    "family": "Catamaran",
+    "weight": "300",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Catamaran__300_normal.ttf"
+  },
+  {
+    "family": "Catamaran",
+    "weight": "400",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Catamaran__400_normal.ttf"
+  },
+  {
+    "family": "Catamaran",
+    "weight": "500",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Catamaran__500_normal.ttf"
+  },
+  {
+    "family": "Catamaran",
+    "weight": "600",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Catamaran__600_normal.ttf"
+  },
+  {
+    "family": "Catamaran",
+    "weight": "700",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Catamaran__700_normal.ttf"
+  },
+  {
+    "family": "Chakra Petch",
+    "weight": "400",
+    "style": "italic",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Chakra_Petch__400_italic.ttf"
+  },
+  {
+    "family": "Chakra Petch",
+    "weight": "700",
+    "style": "italic",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Chakra_Petch__700_italic.ttf"
+  },
+  {
+    "family": "Chakra Petch",
+    "weight": "300",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Chakra_Petch__300_normal.ttf"
+  },
+  {
+    "family": "Chakra Petch",
+    "weight": "400",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Chakra_Petch__400_normal.ttf"
+  },
+  {
+    "family": "Chakra Petch",
+    "weight": "500",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Chakra_Petch__500_normal.ttf"
+  },
+  {
+    "family": "Chakra Petch",
+    "weight": "600",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Chakra_Petch__600_normal.ttf"
+  },
+  {
+    "family": "Chakra Petch",
+    "weight": "700",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Chakra_Petch__700_normal.ttf"
+  },
+  {
+    "family": "Rajdhani",
+    "weight": "300",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Rajdhani__300_normal.ttf"
+  },
+  {
+    "family": "Rajdhani",
+    "weight": "400",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Rajdhani__400_normal.ttf"
+  },
+  {
+    "family": "Rajdhani",
+    "weight": "500",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Rajdhani__500_normal.ttf"
+  },
+  {
+    "family": "Rajdhani",
+    "weight": "600",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Rajdhani__600_normal.ttf"
+  },
+  {
+    "family": "Rajdhani",
+    "weight": "700",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Rajdhani__700_normal.ttf"
+  },
+  {
+    "family": "Teko",
+    "weight": "300",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Teko__300_normal.ttf"
+  },
+  {
+    "family": "Teko",
+    "weight": "400",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Teko__400_normal.ttf"
+  },
+  {
+    "family": "Teko",
+    "weight": "500",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Teko__500_normal.ttf"
+  },
+  {
+    "family": "Teko",
+    "weight": "600",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Teko__600_normal.ttf"
+  },
+  {
+    "family": "Teko",
+    "weight": "700",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Teko__700_normal.ttf"
+  },
+  {
+    "family": "Yanone Kaffeesatz",
+    "weight": "300",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Yanone_Kaffeesatz__300_normal.ttf"
+  },
+  {
+    "family": "Yanone Kaffeesatz",
+    "weight": "400",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Yanone_Kaffeesatz__400_normal.ttf"
+  },
+  {
+    "family": "Yanone Kaffeesatz",
+    "weight": "500",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Yanone_Kaffeesatz__500_normal.ttf"
+  },
+  {
+    "family": "Yanone Kaffeesatz",
+    "weight": "600",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Yanone_Kaffeesatz__600_normal.ttf"
+  },
+  {
+    "family": "Yanone Kaffeesatz",
+    "weight": "700",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Yanone_Kaffeesatz__700_normal.ttf"
+  },
+  {
+    "family": "Oxygen",
+    "weight": "300",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Oxygen__300_normal.ttf"
+  },
+  {
+    "family": "Oxygen",
+    "weight": "400",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Oxygen__400_normal.ttf"
+  },
+  {
+    "family": "Oxygen",
+    "weight": "700",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Oxygen__700_normal.ttf"
+  },
+  {
+    "family": "Questrial",
+    "weight": "400",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Questrial__400_normal.ttf"
+  },
+  {
+    "family": "Didact Gothic",
+    "weight": "400",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Didact_Gothic__400_normal.ttf"
+  },
+  {
+    "family": "Albert Sans",
+    "weight": "400",
+    "style": "italic",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Albert_Sans__400_italic.ttf"
+  },
+  {
+    "family": "Albert Sans",
+    "weight": "700",
+    "style": "italic",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Albert_Sans__700_italic.ttf"
+  },
+  {
+    "family": "Albert Sans",
+    "weight": "300",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Albert_Sans__300_normal.ttf"
+  },
+  {
+    "family": "Albert Sans",
+    "weight": "400",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Albert_Sans__400_normal.ttf"
+  },
+  {
+    "family": "Albert Sans",
+    "weight": "500",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Albert_Sans__500_normal.ttf"
+  },
+  {
+    "family": "Albert Sans",
+    "weight": "600",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Albert_Sans__600_normal.ttf"
+  },
+  {
+    "family": "Albert Sans",
+    "weight": "700",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Albert_Sans__700_normal.ttf"
+  },
+  {
+    "family": "Gidole",
+    "weight": "400",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Gidole__400_normal.ttf"
+  },
+  {
+    "family": "Abel",
+    "weight": "400",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Abel__400_normal.ttf"
+  },
+  {
+    "family": "Overpass",
+    "weight": "400",
+    "style": "italic",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Overpass__400_italic.ttf"
+  },
+  {
+    "family": "Overpass",
+    "weight": "700",
+    "style": "italic",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Overpass__700_italic.ttf"
+  },
+  {
+    "family": "Overpass",
+    "weight": "300",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Overpass__300_normal.ttf"
+  },
+  {
+    "family": "Overpass",
+    "weight": "400",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Overpass__400_normal.ttf"
+  },
+  {
+    "family": "Overpass",
+    "weight": "500",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Overpass__500_normal.ttf"
+  },
+  {
+    "family": "Overpass",
+    "weight": "600",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Overpass__600_normal.ttf"
+  },
+  {
+    "family": "Overpass",
+    "weight": "700",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Overpass__700_normal.ttf"
+  },
+  {
+    "family": "Commissioner",
+    "weight": "300",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Commissioner__300_normal.ttf"
+  },
+  {
+    "family": "Commissioner",
+    "weight": "400",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Commissioner__400_normal.ttf"
+  },
+  {
+    "family": "Commissioner",
+    "weight": "500",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Commissioner__500_normal.ttf"
+  },
+  {
+    "family": "Commissioner",
+    "weight": "600",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Commissioner__600_normal.ttf"
+  },
+  {
+    "family": "Commissioner",
+    "weight": "700",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Commissioner__700_normal.ttf"
+  },
+  {
+    "family": "Syne",
+    "weight": "400",
+    "style": "normal",
+    "category": "display",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Syne__400_normal.ttf"
+  },
+  {
+    "family": "Syne",
+    "weight": "500",
+    "style": "normal",
+    "category": "display",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Syne__500_normal.ttf"
+  },
+  {
+    "family": "Syne",
+    "weight": "600",
+    "style": "normal",
+    "category": "display",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Syne__600_normal.ttf"
+  },
+  {
+    "family": "Syne",
+    "weight": "700",
+    "style": "normal",
+    "category": "display",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Syne__700_normal.ttf"
+  },
+  {
+    "family": "Playfair Display",
+    "weight": "400",
+    "style": "italic",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Playfair_Display__400_italic.ttf"
+  },
+  {
+    "family": "Playfair Display",
+    "weight": "700",
+    "style": "italic",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Playfair_Display__700_italic.ttf"
+  },
+  {
+    "family": "Playfair Display",
+    "weight": "400",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Playfair_Display__400_normal.ttf"
+  },
+  {
+    "family": "Playfair Display",
+    "weight": "500",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Playfair_Display__500_normal.ttf"
+  },
+  {
+    "family": "Playfair Display",
+    "weight": "600",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Playfair_Display__600_normal.ttf"
+  },
+  {
+    "family": "Playfair Display",
+    "weight": "700",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Playfair_Display__700_normal.ttf"
+  },
+  {
+    "family": "Merriweather",
+    "weight": "400",
+    "style": "italic",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Merriweather__400_italic.ttf"
+  },
+  {
+    "family": "Merriweather",
+    "weight": "700",
+    "style": "italic",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Merriweather__700_italic.ttf"
+  },
+  {
+    "family": "Merriweather",
+    "weight": "300",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Merriweather__300_normal.ttf"
+  },
+  {
+    "family": "Merriweather",
+    "weight": "400",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Merriweather__400_normal.ttf"
+  },
+  {
+    "family": "Merriweather",
+    "weight": "500",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Merriweather__500_normal.ttf"
+  },
+  {
+    "family": "Merriweather",
+    "weight": "600",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Merriweather__600_normal.ttf"
+  },
+  {
+    "family": "Merriweather",
+    "weight": "700",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Merriweather__700_normal.ttf"
+  },
+  {
+    "family": "Lora",
+    "weight": "400",
+    "style": "italic",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Lora__400_italic.ttf"
+  },
+  {
+    "family": "Lora",
+    "weight": "700",
+    "style": "italic",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Lora__700_italic.ttf"
+  },
+  {
+    "family": "Lora",
+    "weight": "400",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Lora__400_normal.ttf"
+  },
+  {
+    "family": "Lora",
+    "weight": "500",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Lora__500_normal.ttf"
+  },
+  {
+    "family": "Lora",
+    "weight": "600",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Lora__600_normal.ttf"
+  },
+  {
+    "family": "Lora",
+    "weight": "700",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Lora__700_normal.ttf"
+  },
+  {
+    "family": "PT Serif",
+    "weight": "400",
+    "style": "italic",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\PT_Serif__400_italic.ttf"
+  },
+  {
+    "family": "PT Serif",
+    "weight": "700",
+    "style": "italic",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\PT_Serif__700_italic.ttf"
+  },
+  {
+    "family": "PT Serif",
+    "weight": "400",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\PT_Serif__400_normal.ttf"
+  },
+  {
+    "family": "PT Serif",
+    "weight": "700",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\PT_Serif__700_normal.ttf"
+  },
+  {
+    "family": "EB Garamond",
+    "weight": "400",
+    "style": "italic",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\EB_Garamond__400_italic.ttf"
+  },
+  {
+    "family": "EB Garamond",
+    "weight": "700",
+    "style": "italic",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\EB_Garamond__700_italic.ttf"
+  },
+  {
+    "family": "EB Garamond",
+    "weight": "400",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\EB_Garamond__400_normal.ttf"
+  },
+  {
+    "family": "EB Garamond",
+    "weight": "500",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\EB_Garamond__500_normal.ttf"
+  },
+  {
+    "family": "EB Garamond",
+    "weight": "600",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\EB_Garamond__600_normal.ttf"
+  },
+  {
+    "family": "EB Garamond",
+    "weight": "700",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\EB_Garamond__700_normal.ttf"
+  },
+  {
+    "family": "Libre Baskerville",
+    "weight": "400",
+    "style": "italic",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Libre_Baskerville__400_italic.ttf"
+  },
+  {
+    "family": "Libre Baskerville",
+    "weight": "700",
+    "style": "italic",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Libre_Baskerville__700_italic.ttf"
+  },
+  {
+    "family": "Libre Baskerville",
+    "weight": "400",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Libre_Baskerville__400_normal.ttf"
+  },
+  {
+    "family": "Libre Baskerville",
+    "weight": "500",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Libre_Baskerville__500_normal.ttf"
+  },
+  {
+    "family": "Libre Baskerville",
+    "weight": "600",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Libre_Baskerville__600_normal.ttf"
+  },
+  {
+    "family": "Libre Baskerville",
+    "weight": "700",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Libre_Baskerville__700_normal.ttf"
+  },
+  {
+    "family": "Crimson Text",
+    "weight": "400",
+    "style": "italic",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Crimson_Text__400_italic.ttf"
+  },
+  {
+    "family": "Crimson Text",
+    "weight": "700",
+    "style": "italic",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Crimson_Text__700_italic.ttf"
+  },
+  {
+    "family": "Crimson Text",
+    "weight": "400",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Crimson_Text__400_normal.ttf"
+  },
+  {
+    "family": "Crimson Text",
+    "weight": "600",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Crimson_Text__600_normal.ttf"
+  },
+  {
+    "family": "Crimson Text",
+    "weight": "700",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Crimson_Text__700_normal.ttf"
+  },
+  {
+    "family": "Crimson Pro",
+    "weight": "400",
+    "style": "italic",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Crimson_Pro__400_italic.ttf"
+  },
+  {
+    "family": "Crimson Pro",
+    "weight": "700",
+    "style": "italic",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Crimson_Pro__700_italic.ttf"
+  },
+  {
+    "family": "Crimson Pro",
+    "weight": "300",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Crimson_Pro__300_normal.ttf"
+  },
+  {
+    "family": "Crimson Pro",
+    "weight": "400",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Crimson_Pro__400_normal.ttf"
+  },
+  {
+    "family": "Crimson Pro",
+    "weight": "500",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Crimson_Pro__500_normal.ttf"
+  },
+  {
+    "family": "Crimson Pro",
+    "weight": "600",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Crimson_Pro__600_normal.ttf"
+  },
+  {
+    "family": "Crimson Pro",
+    "weight": "700",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Crimson_Pro__700_normal.ttf"
+  },
+  {
+    "family": "Cormorant Garamond",
+    "weight": "400",
+    "style": "italic",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Cormorant_Garamond__400_italic.ttf"
+  },
+  {
+    "family": "Cormorant Garamond",
+    "weight": "700",
+    "style": "italic",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Cormorant_Garamond__700_italic.ttf"
+  },
+  {
+    "family": "Cormorant Garamond",
+    "weight": "300",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Cormorant_Garamond__300_normal.ttf"
+  },
+  {
+    "family": "Cormorant Garamond",
+    "weight": "400",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Cormorant_Garamond__400_normal.ttf"
+  },
+  {
+    "family": "Cormorant Garamond",
+    "weight": "500",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Cormorant_Garamond__500_normal.ttf"
+  },
+  {
+    "family": "Cormorant Garamond",
+    "weight": "600",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Cormorant_Garamond__600_normal.ttf"
+  },
+  {
+    "family": "Cormorant Garamond",
+    "weight": "700",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Cormorant_Garamond__700_normal.ttf"
+  },
+  {
+    "family": "Cormorant",
+    "weight": "400",
+    "style": "italic",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Cormorant__400_italic.ttf"
+  },
+  {
+    "family": "Cormorant",
+    "weight": "700",
+    "style": "italic",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Cormorant__700_italic.ttf"
+  },
+  {
+    "family": "Cormorant",
+    "weight": "300",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Cormorant__300_normal.ttf"
+  },
+  {
+    "family": "Cormorant",
+    "weight": "400",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Cormorant__400_normal.ttf"
+  },
+  {
+    "family": "Cormorant",
+    "weight": "500",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Cormorant__500_normal.ttf"
+  },
+  {
+    "family": "Cormorant",
+    "weight": "600",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Cormorant__600_normal.ttf"
+  },
+  {
+    "family": "Cormorant",
+    "weight": "700",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Cormorant__700_normal.ttf"
+  },
+  {
+    "family": "Cinzel",
+    "weight": "400",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Cinzel__400_normal.ttf"
+  },
+  {
+    "family": "Cinzel",
+    "weight": "500",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Cinzel__500_normal.ttf"
+  },
+  {
+    "family": "Cinzel",
+    "weight": "600",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Cinzel__600_normal.ttf"
+  },
+  {
+    "family": "Cinzel",
+    "weight": "700",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Cinzel__700_normal.ttf"
+  },
+  {
+    "family": "Bodoni Moda",
+    "weight": "400",
+    "style": "italic",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Bodoni_Moda__400_italic.ttf"
+  },
+  {
+    "family": "Bodoni Moda",
+    "weight": "700",
+    "style": "italic",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Bodoni_Moda__700_italic.ttf"
+  },
+  {
+    "family": "Bodoni Moda",
+    "weight": "400",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Bodoni_Moda__400_normal.ttf"
+  },
+  {
+    "family": "Bodoni Moda",
+    "weight": "500",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Bodoni_Moda__500_normal.ttf"
+  },
+  {
+    "family": "Bodoni Moda",
+    "weight": "600",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Bodoni_Moda__600_normal.ttf"
+  },
+  {
+    "family": "Bodoni Moda",
+    "weight": "700",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Bodoni_Moda__700_normal.ttf"
+  },
+  {
+    "family": "DM Serif Display",
+    "weight": "400",
+    "style": "italic",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\DM_Serif_Display__400_italic.ttf"
+  },
+  {
+    "family": "DM Serif Display",
+    "weight": "400",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\DM_Serif_Display__400_normal.ttf"
+  },
+  {
+    "family": "DM Serif Text",
+    "weight": "400",
+    "style": "italic",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\DM_Serif_Text__400_italic.ttf"
+  },
+  {
+    "family": "DM Serif Text",
+    "weight": "400",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\DM_Serif_Text__400_normal.ttf"
+  },
+  {
+    "family": "Bitter",
+    "weight": "400",
+    "style": "italic",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Bitter__400_italic.ttf"
+  },
+  {
+    "family": "Bitter",
+    "weight": "700",
+    "style": "italic",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Bitter__700_italic.ttf"
+  },
+  {
+    "family": "Bitter",
+    "weight": "300",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Bitter__300_normal.ttf"
+  },
+  {
+    "family": "Bitter",
+    "weight": "400",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Bitter__400_normal.ttf"
+  },
+  {
+    "family": "Bitter",
+    "weight": "500",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Bitter__500_normal.ttf"
+  },
+  {
+    "family": "Bitter",
+    "weight": "600",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Bitter__600_normal.ttf"
+  },
+  {
+    "family": "Bitter",
+    "weight": "700",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Bitter__700_normal.ttf"
+  },
+  {
+    "family": "Arvo",
+    "weight": "400",
+    "style": "italic",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Arvo__400_italic.ttf"
+  },
+  {
+    "family": "Arvo",
+    "weight": "700",
+    "style": "italic",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Arvo__700_italic.ttf"
+  },
+  {
+    "family": "Arvo",
+    "weight": "400",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Arvo__400_normal.ttf"
+  },
+  {
+    "family": "Arvo",
+    "weight": "700",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Arvo__700_normal.ttf"
+  },
+  {
+    "family": "Roboto Slab",
+    "weight": "300",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Roboto_Slab__300_normal.ttf"
+  },
+  {
+    "family": "Roboto Slab",
+    "weight": "400",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Roboto_Slab__400_normal.ttf"
+  },
+  {
+    "family": "Roboto Slab",
+    "weight": "500",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Roboto_Slab__500_normal.ttf"
+  },
+  {
+    "family": "Roboto Slab",
+    "weight": "600",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Roboto_Slab__600_normal.ttf"
+  },
+  {
+    "family": "Roboto Slab",
+    "weight": "700",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Roboto_Slab__700_normal.ttf"
+  },
+  {
+    "family": "Zilla Slab",
+    "weight": "400",
+    "style": "italic",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Zilla_Slab__400_italic.ttf"
+  },
+  {
+    "family": "Zilla Slab",
+    "weight": "700",
+    "style": "italic",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Zilla_Slab__700_italic.ttf"
+  },
+  {
+    "family": "Zilla Slab",
+    "weight": "300",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Zilla_Slab__300_normal.ttf"
+  },
+  {
+    "family": "Zilla Slab",
+    "weight": "400",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Zilla_Slab__400_normal.ttf"
+  },
+  {
+    "family": "Zilla Slab",
+    "weight": "500",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Zilla_Slab__500_normal.ttf"
+  },
+  {
+    "family": "Zilla Slab",
+    "weight": "600",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Zilla_Slab__600_normal.ttf"
+  },
+  {
+    "family": "Zilla Slab",
+    "weight": "700",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Zilla_Slab__700_normal.ttf"
+  },
+  {
+    "family": "Spectral",
+    "weight": "400",
+    "style": "italic",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Spectral__400_italic.ttf"
+  },
+  {
+    "family": "Spectral",
+    "weight": "700",
+    "style": "italic",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Spectral__700_italic.ttf"
+  },
+  {
+    "family": "Spectral",
+    "weight": "300",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Spectral__300_normal.ttf"
+  },
+  {
+    "family": "Spectral",
+    "weight": "400",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Spectral__400_normal.ttf"
+  },
+  {
+    "family": "Spectral",
+    "weight": "500",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Spectral__500_normal.ttf"
+  },
+  {
+    "family": "Spectral",
+    "weight": "600",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Spectral__600_normal.ttf"
+  },
+  {
+    "family": "Spectral",
+    "weight": "700",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Spectral__700_normal.ttf"
+  },
+  {
+    "family": "Source Serif 4",
+    "weight": "400",
+    "style": "italic",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Source_Serif_4__400_italic.ttf"
+  },
+  {
+    "family": "Source Serif 4",
+    "weight": "700",
+    "style": "italic",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Source_Serif_4__700_italic.ttf"
+  },
+  {
+    "family": "Source Serif 4",
+    "weight": "300",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Source_Serif_4__300_normal.ttf"
+  },
+  {
+    "family": "Source Serif 4",
+    "weight": "400",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Source_Serif_4__400_normal.ttf"
+  },
+  {
+    "family": "Source Serif 4",
+    "weight": "500",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Source_Serif_4__500_normal.ttf"
+  },
+  {
+    "family": "Source Serif 4",
+    "weight": "600",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Source_Serif_4__600_normal.ttf"
+  },
+  {
+    "family": "Source Serif 4",
+    "weight": "700",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Source_Serif_4__700_normal.ttf"
+  },
+  {
+    "family": "Noto Serif",
+    "weight": "400",
+    "style": "italic",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Noto_Serif__400_italic.ttf"
+  },
+  {
+    "family": "Noto Serif",
+    "weight": "700",
+    "style": "italic",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Noto_Serif__700_italic.ttf"
+  },
+  {
+    "family": "Noto Serif",
+    "weight": "300",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Noto_Serif__300_normal.ttf"
+  },
+  {
+    "family": "Noto Serif",
+    "weight": "400",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Noto_Serif__400_normal.ttf"
+  },
+  {
+    "family": "Noto Serif",
+    "weight": "500",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Noto_Serif__500_normal.ttf"
+  },
+  {
+    "family": "Noto Serif",
+    "weight": "600",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Noto_Serif__600_normal.ttf"
+  },
+  {
+    "family": "Noto Serif",
+    "weight": "700",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Noto_Serif__700_normal.ttf"
+  },
+  {
+    "family": "Domine",
+    "weight": "400",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Domine__400_normal.ttf"
+  },
+  {
+    "family": "Domine",
+    "weight": "500",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Domine__500_normal.ttf"
+  },
+  {
+    "family": "Domine",
+    "weight": "600",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Domine__600_normal.ttf"
+  },
+  {
+    "family": "Domine",
+    "weight": "700",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Domine__700_normal.ttf"
+  },
+  {
+    "family": "Vollkorn",
+    "weight": "400",
+    "style": "italic",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Vollkorn__400_italic.ttf"
+  },
+  {
+    "family": "Vollkorn",
+    "weight": "700",
+    "style": "italic",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Vollkorn__700_italic.ttf"
+  },
+  {
+    "family": "Vollkorn",
+    "weight": "400",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Vollkorn__400_normal.ttf"
+  },
+  {
+    "family": "Vollkorn",
+    "weight": "500",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Vollkorn__500_normal.ttf"
+  },
+  {
+    "family": "Vollkorn",
+    "weight": "600",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Vollkorn__600_normal.ttf"
+  },
+  {
+    "family": "Vollkorn",
+    "weight": "700",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Vollkorn__700_normal.ttf"
+  },
+  {
+    "family": "Cardo",
+    "weight": "400",
+    "style": "italic",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Cardo__400_italic.ttf"
+  },
+  {
+    "family": "Cardo",
+    "weight": "400",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Cardo__400_normal.ttf"
+  },
+  {
+    "family": "Cardo",
+    "weight": "700",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Cardo__700_normal.ttf"
+  },
+  {
+    "family": "Alegreya",
+    "weight": "400",
+    "style": "italic",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Alegreya__400_italic.ttf"
+  },
+  {
+    "family": "Alegreya",
+    "weight": "700",
+    "style": "italic",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Alegreya__700_italic.ttf"
+  },
+  {
+    "family": "Alegreya",
+    "weight": "400",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Alegreya__400_normal.ttf"
+  },
+  {
+    "family": "Alegreya",
+    "weight": "500",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Alegreya__500_normal.ttf"
+  },
+  {
+    "family": "Alegreya",
+    "weight": "600",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Alegreya__600_normal.ttf"
+  },
+  {
+    "family": "Alegreya",
+    "weight": "700",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Alegreya__700_normal.ttf"
+  },
+  {
+    "family": "Frank Ruhl Libre",
+    "weight": "300",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Frank_Ruhl_Libre__300_normal.ttf"
+  },
+  {
+    "family": "Frank Ruhl Libre",
+    "weight": "400",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Frank_Ruhl_Libre__400_normal.ttf"
+  },
+  {
+    "family": "Frank Ruhl Libre",
+    "weight": "500",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Frank_Ruhl_Libre__500_normal.ttf"
+  },
+  {
+    "family": "Frank Ruhl Libre",
+    "weight": "600",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Frank_Ruhl_Libre__600_normal.ttf"
+  },
+  {
+    "family": "Frank Ruhl Libre",
+    "weight": "700",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Frank_Ruhl_Libre__700_normal.ttf"
+  },
+  {
+    "family": "Bree Serif",
+    "weight": "400",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Bree_Serif__400_normal.ttf"
+  },
+  {
+    "family": "Patua One",
+    "weight": "400",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Patua_One__400_normal.ttf"
+  },
+  {
+    "family": "Alfa Slab One",
+    "weight": "400",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Alfa_Slab_One__400_normal.ttf"
+  },
+  {
+    "family": "Rokkitt",
+    "weight": "400",
+    "style": "italic",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Rokkitt__400_italic.ttf"
+  },
+  {
+    "family": "Rokkitt",
+    "weight": "700",
+    "style": "italic",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Rokkitt__700_italic.ttf"
+  },
+  {
+    "family": "Rokkitt",
+    "weight": "300",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Rokkitt__300_normal.ttf"
+  },
+  {
+    "family": "Rokkitt",
+    "weight": "400",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Rokkitt__400_normal.ttf"
+  },
+  {
+    "family": "Rokkitt",
+    "weight": "500",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Rokkitt__500_normal.ttf"
+  },
+  {
+    "family": "Rokkitt",
+    "weight": "600",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Rokkitt__600_normal.ttf"
+  },
+  {
+    "family": "Rokkitt",
+    "weight": "700",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Rokkitt__700_normal.ttf"
+  },
+  {
+    "family": "Josefin Slab",
+    "weight": "400",
+    "style": "italic",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Josefin_Slab__400_italic.ttf"
+  },
+  {
+    "family": "Josefin Slab",
+    "weight": "700",
+    "style": "italic",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Josefin_Slab__700_italic.ttf"
+  },
+  {
+    "family": "Josefin Slab",
+    "weight": "300",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Josefin_Slab__300_normal.ttf"
+  },
+  {
+    "family": "Josefin Slab",
+    "weight": "400",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Josefin_Slab__400_normal.ttf"
+  },
+  {
+    "family": "Josefin Slab",
+    "weight": "500",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Josefin_Slab__500_normal.ttf"
+  },
+  {
+    "family": "Josefin Slab",
+    "weight": "600",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Josefin_Slab__600_normal.ttf"
+  },
+  {
+    "family": "Josefin Slab",
+    "weight": "700",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Josefin_Slab__700_normal.ttf"
+  },
+  {
+    "family": "Abril Fatface",
+    "weight": "400",
+    "style": "normal",
+    "category": "display",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Abril_Fatface__400_normal.ttf"
+  },
+  {
+    "family": "Prata",
+    "weight": "400",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Prata__400_normal.ttf"
+  },
+  {
+    "family": "Yeseva One",
+    "weight": "400",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Yeseva_One__400_normal.ttf"
+  },
+  {
+    "family": "STIX Two Text",
+    "weight": "400",
+    "style": "italic",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\STIX_Two_Text__400_italic.ttf"
+  },
+  {
+    "family": "STIX Two Text",
+    "weight": "700",
+    "style": "italic",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\STIX_Two_Text__700_italic.ttf"
+  },
+  {
+    "family": "STIX Two Text",
+    "weight": "400",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\STIX_Two_Text__400_normal.ttf"
+  },
+  {
+    "family": "STIX Two Text",
+    "weight": "500",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\STIX_Two_Text__500_normal.ttf"
+  },
+  {
+    "family": "STIX Two Text",
+    "weight": "600",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\STIX_Two_Text__600_normal.ttf"
+  },
+  {
+    "family": "STIX Two Text",
+    "weight": "700",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\STIX_Two_Text__700_normal.ttf"
+  },
+  {
+    "family": "Newsreader",
+    "weight": "400",
+    "style": "italic",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Newsreader__400_italic.ttf"
+  },
+  {
+    "family": "Newsreader",
+    "weight": "700",
+    "style": "italic",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Newsreader__700_italic.ttf"
+  },
+  {
+    "family": "Newsreader",
+    "weight": "300",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Newsreader__300_normal.ttf"
+  },
+  {
+    "family": "Newsreader",
+    "weight": "400",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Newsreader__400_normal.ttf"
+  },
+  {
+    "family": "Newsreader",
+    "weight": "500",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Newsreader__500_normal.ttf"
+  },
+  {
+    "family": "Newsreader",
+    "weight": "600",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Newsreader__600_normal.ttf"
+  },
+  {
+    "family": "Newsreader",
+    "weight": "700",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Newsreader__700_normal.ttf"
+  },
+  {
+    "family": "Fraunces",
+    "weight": "400",
+    "style": "italic",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Fraunces__400_italic.ttf"
+  },
+  {
+    "family": "Fraunces",
+    "weight": "700",
+    "style": "italic",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Fraunces__700_italic.ttf"
+  },
+  {
+    "family": "Fraunces",
+    "weight": "300",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Fraunces__300_normal.ttf"
+  },
+  {
+    "family": "Fraunces",
+    "weight": "400",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Fraunces__400_normal.ttf"
+  },
+  {
+    "family": "Fraunces",
+    "weight": "500",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Fraunces__500_normal.ttf"
+  },
+  {
+    "family": "Fraunces",
+    "weight": "600",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Fraunces__600_normal.ttf"
+  },
+  {
+    "family": "Fraunces",
+    "weight": "700",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Fraunces__700_normal.ttf"
+  },
+  {
+    "family": "Instrument Serif",
+    "weight": "400",
+    "style": "italic",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Instrument_Serif__400_italic.ttf"
+  },
+  {
+    "family": "Instrument Serif",
+    "weight": "400",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Instrument_Serif__400_normal.ttf"
+  },
+  {
+    "family": "Gelasio",
+    "weight": "400",
+    "style": "italic",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Gelasio__400_italic.ttf"
+  },
+  {
+    "family": "Gelasio",
+    "weight": "700",
+    "style": "italic",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Gelasio__700_italic.ttf"
+  },
+  {
+    "family": "Gelasio",
+    "weight": "400",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Gelasio__400_normal.ttf"
+  },
+  {
+    "family": "Gelasio",
+    "weight": "500",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Gelasio__500_normal.ttf"
+  },
+  {
+    "family": "Gelasio",
+    "weight": "600",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Gelasio__600_normal.ttf"
+  },
+  {
+    "family": "Gelasio",
+    "weight": "700",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Gelasio__700_normal.ttf"
+  },
+  {
+    "family": "Lusitana",
+    "weight": "400",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Lusitana__400_normal.ttf"
+  },
+  {
+    "family": "Lusitana",
+    "weight": "700",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Lusitana__700_normal.ttf"
+  },
+  {
+    "family": "Alice",
+    "weight": "400",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Alice__400_normal.ttf"
+  },
+  {
+    "family": "Castoro",
+    "weight": "400",
+    "style": "italic",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Castoro__400_italic.ttf"
+  },
+  {
+    "family": "Castoro",
+    "weight": "700",
+    "style": "italic",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Castoro__700_italic.ttf"
+  },
+  {
+    "family": "Castoro",
+    "weight": "400",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Castoro__400_normal.ttf"
+  },
+  {
+    "family": "Castoro",
+    "weight": "500",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Castoro__500_normal.ttf"
+  },
+  {
+    "family": "Castoro",
+    "weight": "600",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Castoro__600_normal.ttf"
+  },
+  {
+    "family": "Castoro",
+    "weight": "700",
+    "style": "normal",
+    "category": "serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Castoro__700_normal.ttf"
+  },
+  {
+    "family": "Lobster",
+    "weight": "400",
+    "style": "normal",
+    "category": "display",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Lobster__400_normal.ttf"
+  },
+  {
+    "family": "Pacifico",
+    "weight": "400",
+    "style": "normal",
+    "category": "handwriting",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Pacifico__400_normal.ttf"
+  },
+  {
+    "family": "Righteous",
+    "weight": "400",
+    "style": "normal",
+    "category": "display",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Righteous__400_normal.ttf"
+  },
+  {
+    "family": "Fredoka",
+    "weight": "300",
+    "style": "normal",
+    "category": "display",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Fredoka__300_normal.ttf"
+  },
+  {
+    "family": "Fredoka",
+    "weight": "400",
+    "style": "normal",
+    "category": "display",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Fredoka__400_normal.ttf"
+  },
+  {
+    "family": "Fredoka",
+    "weight": "500",
+    "style": "normal",
+    "category": "display",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Fredoka__500_normal.ttf"
+  },
+  {
+    "family": "Fredoka",
+    "weight": "600",
+    "style": "normal",
+    "category": "display",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Fredoka__600_normal.ttf"
+  },
+  {
+    "family": "Fredoka",
+    "weight": "700",
+    "style": "normal",
+    "category": "display",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Fredoka__700_normal.ttf"
+  },
+  {
+    "family": "Bangers",
+    "weight": "400",
+    "style": "normal",
+    "category": "display",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Bangers__400_normal.ttf"
+  },
+  {
+    "family": "Russo One",
+    "weight": "400",
+    "style": "normal",
+    "category": "display",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Russo_One__400_normal.ttf"
+  },
+  {
+    "family": "Black Ops One",
+    "weight": "400",
+    "style": "normal",
+    "category": "display",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Black_Ops_One__400_normal.ttf"
+  },
+  {
+    "family": "Permanent Marker",
+    "weight": "400",
+    "style": "normal",
+    "category": "handwriting",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Permanent_Marker__400_normal.ttf"
+  },
+  {
+    "family": "Comfortaa",
+    "weight": "300",
+    "style": "normal",
+    "category": "display",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Comfortaa__300_normal.ttf"
+  },
+  {
+    "family": "Comfortaa",
+    "weight": "400",
+    "style": "normal",
+    "category": "display",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Comfortaa__400_normal.ttf"
+  },
+  {
+    "family": "Comfortaa",
+    "weight": "500",
+    "style": "normal",
+    "category": "display",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Comfortaa__500_normal.ttf"
+  },
+  {
+    "family": "Comfortaa",
+    "weight": "600",
+    "style": "normal",
+    "category": "display",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Comfortaa__600_normal.ttf"
+  },
+  {
+    "family": "Comfortaa",
+    "weight": "700",
+    "style": "normal",
+    "category": "display",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Comfortaa__700_normal.ttf"
+  },
+  {
+    "family": "Audiowide",
+    "weight": "400",
+    "style": "normal",
+    "category": "display",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Audiowide__400_normal.ttf"
+  },
+  {
+    "family": "Orbitron",
+    "weight": "400",
+    "style": "normal",
+    "category": "display",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Orbitron__400_normal.ttf"
+  },
+  {
+    "family": "Orbitron",
+    "weight": "500",
+    "style": "normal",
+    "category": "display",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Orbitron__500_normal.ttf"
+  },
+  {
+    "family": "Orbitron",
+    "weight": "600",
+    "style": "normal",
+    "category": "display",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Orbitron__600_normal.ttf"
+  },
+  {
+    "family": "Orbitron",
+    "weight": "700",
+    "style": "normal",
+    "category": "display",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Orbitron__700_normal.ttf"
+  },
+  {
+    "family": "Press Start 2P",
+    "weight": "400",
+    "style": "normal",
+    "category": "display",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Press_Start_2P__400_normal.ttf"
+  },
+  {
+    "family": "Bungee",
+    "weight": "400",
+    "style": "normal",
+    "category": "display",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Bungee__400_normal.ttf"
+  },
+  {
+    "family": "Passion One",
+    "weight": "400",
+    "style": "normal",
+    "category": "display",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Passion_One__400_normal.ttf"
+  },
+  {
+    "family": "Passion One",
+    "weight": "700",
+    "style": "normal",
+    "category": "display",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Passion_One__700_normal.ttf"
+  },
+  {
+    "family": "Titan One",
+    "weight": "400",
+    "style": "normal",
+    "category": "display",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Titan_One__400_normal.ttf"
+  },
+  {
+    "family": "Luckiest Guy",
+    "weight": "400",
+    "style": "normal",
+    "category": "display",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Luckiest_Guy__400_normal.ttf"
+  },
+  {
+    "family": "Lilita One",
+    "weight": "400",
+    "style": "normal",
+    "category": "display",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Lilita_One__400_normal.ttf"
+  },
+  {
+    "family": "Syncopate",
+    "weight": "400",
+    "style": "normal",
+    "category": "display",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Syncopate__400_normal.ttf"
+  },
+  {
+    "family": "Syncopate",
+    "weight": "700",
+    "style": "normal",
+    "category": "display",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Syncopate__700_normal.ttf"
+  },
+  {
+    "family": "Cinzel Decorative",
+    "weight": "400",
+    "style": "normal",
+    "category": "display",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Cinzel_Decorative__400_normal.ttf"
+  },
+  {
+    "family": "Cinzel Decorative",
+    "weight": "700",
+    "style": "normal",
+    "category": "display",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Cinzel_Decorative__700_normal.ttf"
+  },
+  {
+    "family": "Graduate",
+    "weight": "400",
+    "style": "normal",
+    "category": "display",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Graduate__400_normal.ttf"
+  },
+  {
+    "family": "Special Elite",
+    "weight": "400",
+    "style": "normal",
+    "category": "display",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Special_Elite__400_normal.ttf"
+  },
+  {
+    "family": "Fugaz One",
+    "weight": "400",
+    "style": "normal",
+    "category": "display",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Fugaz_One__400_normal.ttf"
+  },
+  {
+    "family": "Michroma",
+    "weight": "400",
+    "style": "normal",
+    "category": "display",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Michroma__400_normal.ttf"
+  },
+  {
+    "family": "Staatliches",
+    "weight": "400",
+    "style": "normal",
+    "category": "display",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Staatliches__400_normal.ttf"
+  },
+  {
+    "family": "Josefin Sans",
+    "weight": "400",
+    "style": "italic",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Josefin_Sans__400_italic.ttf"
+  },
+  {
+    "family": "Josefin Sans",
+    "weight": "700",
+    "style": "italic",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Josefin_Sans__700_italic.ttf"
+  },
+  {
+    "family": "Josefin Sans",
+    "weight": "300",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Josefin_Sans__300_normal.ttf"
+  },
+  {
+    "family": "Josefin Sans",
+    "weight": "400",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Josefin_Sans__400_normal.ttf"
+  },
+  {
+    "family": "Josefin Sans",
+    "weight": "500",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Josefin_Sans__500_normal.ttf"
+  },
+  {
+    "family": "Josefin Sans",
+    "weight": "600",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Josefin_Sans__600_normal.ttf"
+  },
+  {
+    "family": "Josefin Sans",
+    "weight": "700",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Josefin_Sans__700_normal.ttf"
+  },
+  {
+    "family": "JetBrains Mono",
+    "weight": "400",
+    "style": "italic",
+    "category": "monospace",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\JetBrains_Mono__400_italic.ttf"
+  },
+  {
+    "family": "JetBrains Mono",
+    "weight": "700",
+    "style": "italic",
+    "category": "monospace",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\JetBrains_Mono__700_italic.ttf"
+  },
+  {
+    "family": "JetBrains Mono",
+    "weight": "300",
+    "style": "normal",
+    "category": "monospace",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\JetBrains_Mono__300_normal.ttf"
+  },
+  {
+    "family": "JetBrains Mono",
+    "weight": "400",
+    "style": "normal",
+    "category": "monospace",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\JetBrains_Mono__400_normal.ttf"
+  },
+  {
+    "family": "JetBrains Mono",
+    "weight": "500",
+    "style": "normal",
+    "category": "monospace",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\JetBrains_Mono__500_normal.ttf"
+  },
+  {
+    "family": "JetBrains Mono",
+    "weight": "600",
+    "style": "normal",
+    "category": "monospace",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\JetBrains_Mono__600_normal.ttf"
+  },
+  {
+    "family": "JetBrains Mono",
+    "weight": "700",
+    "style": "normal",
+    "category": "monospace",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\JetBrains_Mono__700_normal.ttf"
+  },
+  {
+    "family": "Fira Code",
+    "weight": "300",
+    "style": "normal",
+    "category": "monospace",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Fira_Code__300_normal.ttf"
+  },
+  {
+    "family": "Fira Code",
+    "weight": "400",
+    "style": "normal",
+    "category": "monospace",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Fira_Code__400_normal.ttf"
+  },
+  {
+    "family": "Fira Code",
+    "weight": "500",
+    "style": "normal",
+    "category": "monospace",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Fira_Code__500_normal.ttf"
+  },
+  {
+    "family": "Fira Code",
+    "weight": "600",
+    "style": "normal",
+    "category": "monospace",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Fira_Code__600_normal.ttf"
+  },
+  {
+    "family": "Fira Code",
+    "weight": "700",
+    "style": "normal",
+    "category": "monospace",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Fira_Code__700_normal.ttf"
+  },
+  {
+    "family": "IBM Plex Mono",
+    "weight": "400",
+    "style": "italic",
+    "category": "monospace",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\IBM_Plex_Mono__400_italic.ttf"
+  },
+  {
+    "family": "IBM Plex Mono",
+    "weight": "700",
+    "style": "italic",
+    "category": "monospace",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\IBM_Plex_Mono__700_italic.ttf"
+  },
+  {
+    "family": "IBM Plex Mono",
+    "weight": "300",
+    "style": "normal",
+    "category": "monospace",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\IBM_Plex_Mono__300_normal.ttf"
+  },
+  {
+    "family": "IBM Plex Mono",
+    "weight": "400",
+    "style": "normal",
+    "category": "monospace",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\IBM_Plex_Mono__400_normal.ttf"
+  },
+  {
+    "family": "IBM Plex Mono",
+    "weight": "500",
+    "style": "normal",
+    "category": "monospace",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\IBM_Plex_Mono__500_normal.ttf"
+  },
+  {
+    "family": "IBM Plex Mono",
+    "weight": "600",
+    "style": "normal",
+    "category": "monospace",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\IBM_Plex_Mono__600_normal.ttf"
+  },
+  {
+    "family": "IBM Plex Mono",
+    "weight": "700",
+    "style": "normal",
+    "category": "monospace",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\IBM_Plex_Mono__700_normal.ttf"
+  },
+  {
+    "family": "Roboto Mono",
+    "weight": "400",
+    "style": "italic",
+    "category": "monospace",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Roboto_Mono__400_italic.ttf"
+  },
+  {
+    "family": "Roboto Mono",
+    "weight": "700",
+    "style": "italic",
+    "category": "monospace",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Roboto_Mono__700_italic.ttf"
+  },
+  {
+    "family": "Roboto Mono",
+    "weight": "300",
+    "style": "normal",
+    "category": "monospace",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Roboto_Mono__300_normal.ttf"
+  },
+  {
+    "family": "Roboto Mono",
+    "weight": "400",
+    "style": "normal",
+    "category": "monospace",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Roboto_Mono__400_normal.ttf"
+  },
+  {
+    "family": "Roboto Mono",
+    "weight": "500",
+    "style": "normal",
+    "category": "monospace",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Roboto_Mono__500_normal.ttf"
+  },
+  {
+    "family": "Roboto Mono",
+    "weight": "600",
+    "style": "normal",
+    "category": "monospace",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Roboto_Mono__600_normal.ttf"
+  },
+  {
+    "family": "Roboto Mono",
+    "weight": "700",
+    "style": "normal",
+    "category": "monospace",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Roboto_Mono__700_normal.ttf"
+  },
+  {
+    "family": "Source Code Pro",
+    "weight": "400",
+    "style": "italic",
+    "category": "monospace",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Source_Code_Pro__400_italic.ttf"
+  },
+  {
+    "family": "Source Code Pro",
+    "weight": "700",
+    "style": "italic",
+    "category": "monospace",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Source_Code_Pro__700_italic.ttf"
+  },
+  {
+    "family": "Source Code Pro",
+    "weight": "300",
+    "style": "normal",
+    "category": "monospace",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Source_Code_Pro__300_normal.ttf"
+  },
+  {
+    "family": "Source Code Pro",
+    "weight": "400",
+    "style": "normal",
+    "category": "monospace",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Source_Code_Pro__400_normal.ttf"
+  },
+  {
+    "family": "Source Code Pro",
+    "weight": "500",
+    "style": "normal",
+    "category": "monospace",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Source_Code_Pro__500_normal.ttf"
+  },
+  {
+    "family": "Source Code Pro",
+    "weight": "600",
+    "style": "normal",
+    "category": "monospace",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Source_Code_Pro__600_normal.ttf"
+  },
+  {
+    "family": "Source Code Pro",
+    "weight": "700",
+    "style": "normal",
+    "category": "monospace",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Source_Code_Pro__700_normal.ttf"
+  },
+  {
+    "family": "Space Mono",
+    "weight": "400",
+    "style": "italic",
+    "category": "monospace",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Space_Mono__400_italic.ttf"
+  },
+  {
+    "family": "Space Mono",
+    "weight": "700",
+    "style": "italic",
+    "category": "monospace",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Space_Mono__700_italic.ttf"
+  },
+  {
+    "family": "Space Mono",
+    "weight": "400",
+    "style": "normal",
+    "category": "monospace",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Space_Mono__400_normal.ttf"
+  },
+  {
+    "family": "Space Mono",
+    "weight": "700",
+    "style": "normal",
+    "category": "monospace",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Space_Mono__700_normal.ttf"
+  },
+  {
+    "family": "Inconsolata",
+    "weight": "300",
+    "style": "normal",
+    "category": "monospace",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Inconsolata__300_normal.ttf"
+  },
+  {
+    "family": "Inconsolata",
+    "weight": "400",
+    "style": "normal",
+    "category": "monospace",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Inconsolata__400_normal.ttf"
+  },
+  {
+    "family": "Inconsolata",
+    "weight": "500",
+    "style": "normal",
+    "category": "monospace",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Inconsolata__500_normal.ttf"
+  },
+  {
+    "family": "Inconsolata",
+    "weight": "600",
+    "style": "normal",
+    "category": "monospace",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Inconsolata__600_normal.ttf"
+  },
+  {
+    "family": "Inconsolata",
+    "weight": "700",
+    "style": "normal",
+    "category": "monospace",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Inconsolata__700_normal.ttf"
+  },
+  {
+    "family": "Ubuntu Mono",
+    "weight": "400",
+    "style": "italic",
+    "category": "monospace",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Ubuntu_Mono__400_italic.ttf"
+  },
+  {
+    "family": "Ubuntu Mono",
+    "weight": "700",
+    "style": "italic",
+    "category": "monospace",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Ubuntu_Mono__700_italic.ttf"
+  },
+  {
+    "family": "Ubuntu Mono",
+    "weight": "400",
+    "style": "normal",
+    "category": "monospace",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Ubuntu_Mono__400_normal.ttf"
+  },
+  {
+    "family": "Ubuntu Mono",
+    "weight": "700",
+    "style": "normal",
+    "category": "monospace",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Ubuntu_Mono__700_normal.ttf"
+  },
+  {
+    "family": "Cousine",
+    "weight": "400",
+    "style": "italic",
+    "category": "monospace",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Cousine__400_italic.ttf"
+  },
+  {
+    "family": "Cousine",
+    "weight": "700",
+    "style": "italic",
+    "category": "monospace",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Cousine__700_italic.ttf"
+  },
+  {
+    "family": "Cousine",
+    "weight": "400",
+    "style": "normal",
+    "category": "monospace",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Cousine__400_normal.ttf"
+  },
+  {
+    "family": "Cousine",
+    "weight": "700",
+    "style": "normal",
+    "category": "monospace",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Cousine__700_normal.ttf"
+  },
+  {
+    "family": "Share Tech Mono",
+    "weight": "400",
+    "style": "normal",
+    "category": "monospace",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Share_Tech_Mono__400_normal.ttf"
+  },
+  {
+    "family": "Overpass Mono",
+    "weight": "300",
+    "style": "normal",
+    "category": "monospace",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Overpass_Mono__300_normal.ttf"
+  },
+  {
+    "family": "Overpass Mono",
+    "weight": "400",
+    "style": "normal",
+    "category": "monospace",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Overpass_Mono__400_normal.ttf"
+  },
+  {
+    "family": "Overpass Mono",
+    "weight": "500",
+    "style": "normal",
+    "category": "monospace",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Overpass_Mono__500_normal.ttf"
+  },
+  {
+    "family": "Overpass Mono",
+    "weight": "600",
+    "style": "normal",
+    "category": "monospace",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Overpass_Mono__600_normal.ttf"
+  },
+  {
+    "family": "Overpass Mono",
+    "weight": "700",
+    "style": "normal",
+    "category": "monospace",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Overpass_Mono__700_normal.ttf"
+  },
+  {
+    "family": "Anonymous Pro",
+    "weight": "400",
+    "style": "italic",
+    "category": "monospace",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Anonymous_Pro__400_italic.ttf"
+  },
+  {
+    "family": "Anonymous Pro",
+    "weight": "700",
+    "style": "italic",
+    "category": "monospace",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Anonymous_Pro__700_italic.ttf"
+  },
+  {
+    "family": "Anonymous Pro",
+    "weight": "400",
+    "style": "normal",
+    "category": "monospace",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Anonymous_Pro__400_normal.ttf"
+  },
+  {
+    "family": "Anonymous Pro",
+    "weight": "700",
+    "style": "normal",
+    "category": "monospace",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Anonymous_Pro__700_normal.ttf"
+  },
+  {
+    "family": "VT323",
+    "weight": "400",
+    "style": "normal",
+    "category": "monospace",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\VT323__400_normal.ttf"
+  },
+  {
+    "family": "Dancing Script",
+    "weight": "400",
+    "style": "normal",
+    "category": "handwriting",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Dancing_Script__400_normal.ttf"
+  },
+  {
+    "family": "Dancing Script",
+    "weight": "500",
+    "style": "normal",
+    "category": "handwriting",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Dancing_Script__500_normal.ttf"
+  },
+  {
+    "family": "Dancing Script",
+    "weight": "600",
+    "style": "normal",
+    "category": "handwriting",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Dancing_Script__600_normal.ttf"
+  },
+  {
+    "family": "Dancing Script",
+    "weight": "700",
+    "style": "normal",
+    "category": "handwriting",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Dancing_Script__700_normal.ttf"
+  },
+  {
+    "family": "Great Vibes",
+    "weight": "400",
+    "style": "normal",
+    "category": "handwriting",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Great_Vibes__400_normal.ttf"
+  },
+  {
+    "family": "Satisfy",
+    "weight": "400",
+    "style": "normal",
+    "category": "handwriting",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Satisfy__400_normal.ttf"
+  },
+  {
+    "family": "Caveat",
+    "weight": "400",
+    "style": "normal",
+    "category": "handwriting",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Caveat__400_normal.ttf"
+  },
+  {
+    "family": "Caveat",
+    "weight": "500",
+    "style": "normal",
+    "category": "handwriting",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Caveat__500_normal.ttf"
+  },
+  {
+    "family": "Caveat",
+    "weight": "600",
+    "style": "normal",
+    "category": "handwriting",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Caveat__600_normal.ttf"
+  },
+  {
+    "family": "Caveat",
+    "weight": "700",
+    "style": "normal",
+    "category": "handwriting",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Caveat__700_normal.ttf"
+  },
+  {
+    "family": "Kalam",
+    "weight": "300",
+    "style": "normal",
+    "category": "handwriting",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Kalam__300_normal.ttf"
+  },
+  {
+    "family": "Kalam",
+    "weight": "400",
+    "style": "normal",
+    "category": "handwriting",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Kalam__400_normal.ttf"
+  },
+  {
+    "family": "Kalam",
+    "weight": "700",
+    "style": "normal",
+    "category": "handwriting",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Kalam__700_normal.ttf"
+  },
+  {
+    "family": "Sacramento",
+    "weight": "400",
+    "style": "normal",
+    "category": "handwriting",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Sacramento__400_normal.ttf"
+  },
+  {
+    "family": "Alex Brush",
+    "weight": "400",
+    "style": "normal",
+    "category": "handwriting",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Alex_Brush__400_normal.ttf"
+  },
+  {
+    "family": "Allura",
+    "weight": "400",
+    "style": "normal",
+    "category": "handwriting",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Allura__400_normal.ttf"
+  },
+  {
+    "family": "Courgette",
+    "weight": "400",
+    "style": "normal",
+    "category": "handwriting",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Courgette__400_normal.ttf"
+  },
+  {
+    "family": "Cookie",
+    "weight": "400",
+    "style": "normal",
+    "category": "handwriting",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Cookie__400_normal.ttf"
+  },
+  {
+    "family": "Yellowtail",
+    "weight": "400",
+    "style": "normal",
+    "category": "handwriting",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Yellowtail__400_normal.ttf"
+  },
+  {
+    "family": "Kaushan Script",
+    "weight": "400",
+    "style": "normal",
+    "category": "handwriting",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Kaushan_Script__400_normal.ttf"
+  },
+  {
+    "family": "Patrick Hand",
+    "weight": "400",
+    "style": "normal",
+    "category": "handwriting",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Patrick_Hand__400_normal.ttf"
+  },
+  {
+    "family": "Indie Flower",
+    "weight": "400",
+    "style": "normal",
+    "category": "handwriting",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Indie_Flower__400_normal.ttf"
+  },
+  {
+    "family": "Shadows Into Light",
+    "weight": "400",
+    "style": "normal",
+    "category": "handwriting",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Shadows_Into_Light__400_normal.ttf"
+  },
+  {
+    "family": "Amatic SC",
+    "weight": "400",
+    "style": "normal",
+    "category": "handwriting",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Amatic_SC__400_normal.ttf"
+  },
+  {
+    "family": "Amatic SC",
+    "weight": "700",
+    "style": "normal",
+    "category": "handwriting",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Amatic_SC__700_normal.ttf"
+  },
+  {
+    "family": "Architects Daughter",
+    "weight": "400",
+    "style": "normal",
+    "category": "handwriting",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Architects_Daughter__400_normal.ttf"
+  },
+  {
+    "family": "Tangerine",
+    "weight": "400",
+    "style": "normal",
+    "category": "handwriting",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Tangerine__400_normal.ttf"
+  },
+  {
+    "family": "Tangerine",
+    "weight": "700",
+    "style": "normal",
+    "category": "handwriting",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Tangerine__700_normal.ttf"
+  },
+  {
+    "family": "Parisienne",
+    "weight": "400",
+    "style": "normal",
+    "category": "handwriting",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Parisienne__400_normal.ttf"
+  },
+  {
+    "family": "Marck Script",
+    "weight": "400",
+    "style": "normal",
+    "category": "handwriting",
+    "source": "google",
+    "path": "C:\\Users\\braiz\\Music\\visual-template-editor\\backend\\fonts\\google\\Marck_Script__400_normal.ttf"
+  },
+  {
+    "family": "Arial",
+    "weight": "400",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "system",
+    "path": "C:\\Windows\\Fonts\\arial.ttf"
+  },
+  {
+    "family": "Arial",
+    "weight": "700",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "system",
+    "path": "C:\\Windows\\Fonts\\arialbd.ttf"
+  },
+  {
+    "family": "Arial",
+    "weight": "400",
+    "style": "italic",
+    "category": "sans-serif",
+    "source": "system",
+    "path": "C:\\Windows\\Fonts\\ariali.ttf"
+  },
+  {
+    "family": "Arial",
+    "weight": "700",
+    "style": "italic",
+    "category": "sans-serif",
+    "source": "system",
+    "path": "C:\\Windows\\Fonts\\arialbi.ttf"
+  },
+  {
+    "family": "Arial Black",
+    "weight": "900",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "system",
+    "path": "C:\\Windows\\Fonts\\ariblk.ttf"
+  },
+  {
+    "family": "Calibri",
+    "weight": "400",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "system",
+    "path": "C:\\Windows\\Fonts\\calibri.ttf"
+  },
+  {
+    "family": "Calibri",
+    "weight": "700",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "system",
+    "path": "C:\\Windows\\Fonts\\calibrib.ttf"
+  },
+  {
+    "family": "Calibri",
+    "weight": "400",
+    "style": "italic",
+    "category": "sans-serif",
+    "source": "system",
+    "path": "C:\\Windows\\Fonts\\calibrii.ttf"
+  },
+  {
+    "family": "Calibri",
+    "weight": "300",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "system",
+    "path": "C:\\Windows\\Fonts\\calibril.ttf"
+  },
+  {
+    "family": "Cambria",
+    "weight": "400",
+    "style": "normal",
+    "category": "serif",
+    "source": "system",
+    "path": "C:\\Windows\\Fonts\\cambria.ttc"
+  },
+  {
+    "family": "Cambria",
+    "weight": "700",
+    "style": "normal",
+    "category": "serif",
+    "source": "system",
+    "path": "C:\\Windows\\Fonts\\cambriab.ttf"
+  },
+  {
+    "family": "Cambria",
+    "weight": "400",
+    "style": "italic",
+    "category": "serif",
+    "source": "system",
+    "path": "C:\\Windows\\Fonts\\cambriai.ttf"
+  },
+  {
+    "family": "Candara",
+    "weight": "400",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "system",
+    "path": "C:\\Windows\\Fonts\\candara.ttf"
+  },
+  {
+    "family": "Candara",
+    "weight": "700",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "system",
+    "path": "C:\\Windows\\Fonts\\candarab.ttf"
+  },
+  {
+    "family": "Candara",
+    "weight": "400",
+    "style": "italic",
+    "category": "sans-serif",
+    "source": "system",
+    "path": "C:\\Windows\\Fonts\\candarai.ttf"
+  },
+  {
+    "family": "Comic Sans MS",
+    "weight": "400",
+    "style": "normal",
+    "category": "handwriting",
+    "source": "system",
+    "path": "C:\\Windows\\Fonts\\comic.ttf"
+  },
+  {
+    "family": "Comic Sans MS",
+    "weight": "700",
+    "style": "normal",
+    "category": "handwriting",
+    "source": "system",
+    "path": "C:\\Windows\\Fonts\\comicbd.ttf"
+  },
+  {
+    "family": "Consolas",
+    "weight": "400",
+    "style": "normal",
+    "category": "monospace",
+    "source": "system",
+    "path": "C:\\Windows\\Fonts\\consola.ttf"
+  },
+  {
+    "family": "Consolas",
+    "weight": "700",
+    "style": "normal",
+    "category": "monospace",
+    "source": "system",
+    "path": "C:\\Windows\\Fonts\\consolab.ttf"
+  },
+  {
+    "family": "Consolas",
+    "weight": "400",
+    "style": "italic",
+    "category": "monospace",
+    "source": "system",
+    "path": "C:\\Windows\\Fonts\\consolai.ttf"
+  },
+  {
+    "family": "Constantia",
+    "weight": "400",
+    "style": "normal",
+    "category": "serif",
+    "source": "system",
+    "path": "C:\\Windows\\Fonts\\constan.ttf"
+  },
+  {
+    "family": "Constantia",
+    "weight": "700",
+    "style": "normal",
+    "category": "serif",
+    "source": "system",
+    "path": "C:\\Windows\\Fonts\\constanb.ttf"
+  },
+  {
+    "family": "Constantia",
+    "weight": "400",
+    "style": "italic",
+    "category": "serif",
+    "source": "system",
+    "path": "C:\\Windows\\Fonts\\constani.ttf"
+  },
+  {
+    "family": "Corbel",
+    "weight": "400",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "system",
+    "path": "C:\\Windows\\Fonts\\corbel.ttf"
+  },
+  {
+    "family": "Corbel",
+    "weight": "700",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "system",
+    "path": "C:\\Windows\\Fonts\\corbelb.ttf"
+  },
+  {
+    "family": "Courier New",
+    "weight": "400",
+    "style": "normal",
+    "category": "monospace",
+    "source": "system",
+    "path": "C:\\Windows\\Fonts\\cour.ttf"
+  },
+  {
+    "family": "Courier New",
+    "weight": "700",
+    "style": "normal",
+    "category": "monospace",
+    "source": "system",
+    "path": "C:\\Windows\\Fonts\\courbd.ttf"
+  },
+  {
+    "family": "Courier New",
+    "weight": "400",
+    "style": "italic",
+    "category": "monospace",
+    "source": "system",
+    "path": "C:\\Windows\\Fonts\\couri.ttf"
+  },
+  {
+    "family": "Ebrima",
+    "weight": "400",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "system",
+    "path": "C:\\Windows\\Fonts\\ebrima.ttf"
+  },
+  {
+    "family": "Ebrima",
+    "weight": "700",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "system",
+    "path": "C:\\Windows\\Fonts\\ebrimabd.ttf"
+  },
+  {
+    "family": "Franklin Gothic Medium",
+    "weight": "500",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "system",
+    "path": "C:\\Windows\\Fonts\\framd.ttf"
+  },
+  {
+    "family": "Franklin Gothic Medium",
+    "weight": "500",
+    "style": "italic",
+    "category": "sans-serif",
+    "source": "system",
+    "path": "C:\\Windows\\Fonts\\framdit.ttf"
+  },
+  {
+    "family": "Gabriola",
+    "weight": "400",
+    "style": "normal",
+    "category": "handwriting",
+    "source": "system",
+    "path": "C:\\Windows\\Fonts\\gabriola.ttf"
+  },
+  {
+    "family": "Georgia",
+    "weight": "400",
+    "style": "normal",
+    "category": "serif",
+    "source": "system",
+    "path": "C:\\Windows\\Fonts\\georgia.ttf"
+  },
+  {
+    "family": "Georgia",
+    "weight": "700",
+    "style": "normal",
+    "category": "serif",
+    "source": "system",
+    "path": "C:\\Windows\\Fonts\\georgiab.ttf"
+  },
+  {
+    "family": "Georgia",
+    "weight": "400",
+    "style": "italic",
+    "category": "serif",
+    "source": "system",
+    "path": "C:\\Windows\\Fonts\\georgiai.ttf"
+  },
+  {
+    "family": "Georgia",
+    "weight": "700",
+    "style": "italic",
+    "category": "serif",
+    "source": "system",
+    "path": "C:\\Windows\\Fonts\\georgiaz.ttf"
+  },
+  {
+    "family": "Impact",
+    "weight": "700",
+    "style": "normal",
+    "category": "display",
+    "source": "system",
+    "path": "C:\\Windows\\Fonts\\impact.ttf"
+  },
+  {
+    "family": "Lucida Console",
+    "weight": "400",
+    "style": "normal",
+    "category": "monospace",
+    "source": "system",
+    "path": "C:\\Windows\\Fonts\\lucon.ttf"
+  },
+  {
+    "family": "Lucida Sans Unicode",
+    "weight": "400",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "system",
+    "path": "C:\\Windows\\Fonts\\l_10646.ttf"
+  },
+  {
+    "family": "Palatino Linotype",
+    "weight": "400",
+    "style": "normal",
+    "category": "serif",
+    "source": "system",
+    "path": "C:\\Windows\\Fonts\\pala.ttf"
+  },
+  {
+    "family": "Palatino Linotype",
+    "weight": "700",
+    "style": "normal",
+    "category": "serif",
+    "source": "system",
+    "path": "C:\\Windows\\Fonts\\palab.ttf"
+  },
+  {
+    "family": "Palatino Linotype",
+    "weight": "400",
+    "style": "italic",
+    "category": "serif",
+    "source": "system",
+    "path": "C:\\Windows\\Fonts\\palai.ttf"
+  },
+  {
+    "family": "Segoe UI",
+    "weight": "400",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "system",
+    "path": "C:\\Windows\\Fonts\\segoeui.ttf"
+  },
+  {
+    "family": "Segoe UI",
+    "weight": "700",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "system",
+    "path": "C:\\Windows\\Fonts\\segoeuib.ttf"
+  },
+  {
+    "family": "Segoe UI",
+    "weight": "400",
+    "style": "italic",
+    "category": "sans-serif",
+    "source": "system",
+    "path": "C:\\Windows\\Fonts\\segoeuii.ttf"
+  },
+  {
+    "family": "Segoe UI",
+    "weight": "300",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "system",
+    "path": "C:\\Windows\\Fonts\\segoeuil.ttf"
+  },
+  {
+    "family": "Segoe UI",
+    "weight": "600",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "system",
+    "path": "C:\\Windows\\Fonts\\seguisb.ttf"
+  },
+  {
+    "family": "Sylfaen",
+    "weight": "400",
+    "style": "normal",
+    "category": "serif",
+    "source": "system",
+    "path": "C:\\Windows\\Fonts\\sylfaen.ttf"
+  },
+  {
+    "family": "Tahoma",
+    "weight": "400",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "system",
+    "path": "C:\\Windows\\Fonts\\tahoma.ttf"
+  },
+  {
+    "family": "Tahoma",
+    "weight": "700",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "system",
+    "path": "C:\\Windows\\Fonts\\tahomabd.ttf"
+  },
+  {
+    "family": "Times New Roman",
+    "weight": "400",
+    "style": "normal",
+    "category": "serif",
+    "source": "system",
+    "path": "C:\\Windows\\Fonts\\times.ttf"
+  },
+  {
+    "family": "Times New Roman",
+    "weight": "700",
+    "style": "normal",
+    "category": "serif",
+    "source": "system",
+    "path": "C:\\Windows\\Fonts\\timesbd.ttf"
+  },
+  {
+    "family": "Times New Roman",
+    "weight": "400",
+    "style": "italic",
+    "category": "serif",
+    "source": "system",
+    "path": "C:\\Windows\\Fonts\\timesi.ttf"
+  },
+  {
+    "family": "Times New Roman",
+    "weight": "700",
+    "style": "italic",
+    "category": "serif",
+    "source": "system",
+    "path": "C:\\Windows\\Fonts\\timesbi.ttf"
+  },
+  {
+    "family": "Trebuchet MS",
+    "weight": "400",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "system",
+    "path": "C:\\Windows\\Fonts\\trebuc.ttf"
+  },
+  {
+    "family": "Trebuchet MS",
+    "weight": "700",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "system",
+    "path": "C:\\Windows\\Fonts\\trebucbd.ttf"
+  },
+  {
+    "family": "Trebuchet MS",
+    "weight": "400",
+    "style": "italic",
+    "category": "sans-serif",
+    "source": "system",
+    "path": "C:\\Windows\\Fonts\\trebucit.ttf"
+  },
+  {
+    "family": "Verdana",
+    "weight": "400",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "system",
+    "path": "C:\\Windows\\Fonts\\verdana.ttf"
+  },
+  {
+    "family": "Verdana",
+    "weight": "700",
+    "style": "normal",
+    "category": "sans-serif",
+    "source": "system",
+    "path": "C:\\Windows\\Fonts\\verdanab.ttf"
+  },
+  {
+    "family": "Verdana",
+    "weight": "400",
+    "style": "italic",
+    "category": "sans-serif",
+    "source": "system",
+    "path": "C:\\Windows\\Fonts\\verdanai.ttf"
+  }
+]
